@@ -19,6 +19,10 @@ brew install ffmpeg node
 git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills
 cd ~/claude-animation-skills && ./install.sh --voice
 ```
+On Windows, run all of this (and Claude Code itself) inside WSL: `wsl --install`, then in Ubuntu use
+`sudo apt install -y ffmpeg git python3 python3-venv` plus Node 18+ instead of `brew`. The scripts are bash and expect a
+Unix-style Python venv, so they do not run in plain PowerShell. The landing page lists the full Windows and Linux steps.
+
 Read `kit/setup.sh` before running it. `--voice` downloads about 1 GB of local voice models and needs no API key.
 
 ## What is here

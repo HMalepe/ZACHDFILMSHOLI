@@ -1,0 +1,11 @@
+{
+  "name": "zachdfilms-holi",
+  "owner": { "name": "Holiday Malepe" },
+  "plugins": [
+    {
+      "name": "zachdfilms",
+      "source": "./plugins/zachdfilms",
+      "description": "Turn any 'what if' question into a researched script and an animated 9:16 explainer short, using the claude-animation-skills engine."
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 {
   "name": "zachdfilms",
-  "version": "1.0.0",
-  "description": "Turn any 'what if' question into a researched script and an animated 9:16 explainer short.",
-  "author": { "name": "Holiday Malepe" }
+  "version": "2.0.0",
+  "description": "Turn any 'what if' question into a fact-checked script and an animated 9:16 explainer short in any style: stick figure, 3D cartoon, low-poly, Minecraft, Kurzgesagt, line art, graphs, maps, exploded views or realistic AI-video shots, mixed on one voiceover.",
+  "author": {
+    "name": "Holiday Malepe"
+  }
 }

@@ -104,7 +104,7 @@ def tile(s):
     for ln in wrap(d, s['name'], f, TW - 24)[:2][::-1]:
         y -= 24
         d.text((12, y + 2), ln, font=f, fill='white')
-    d.text((12, TH - 30), ('engine' if s['made'] != 'ai' else 'AI') + ' · ' + s['suits'][:30], font=small, fill=(205, 210, 222))
+    d.text((12, TH - 30), ('engine' if s['made'] != 'ai' else 'AI') + (' sketch' if s.get('preview') == 'drawn' else '') + ' · ' + s['suits'][:26], font=small, fill=(205, 210, 222))
     label, nf = str(s['n']), font(24)
     w = max(46, d.textlength(label, font=nf) + 22)
     d.rounded_rectangle([10, 10, 10 + w, 56], radius=23, fill='#ffcf3f')

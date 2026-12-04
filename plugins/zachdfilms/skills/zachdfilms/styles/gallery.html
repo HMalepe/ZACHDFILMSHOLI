@@ -41,7 +41,7 @@
     <input id="biz" placeholder="Or type your business: bakery, gym, law firm… and press Pick for me">
     <button class="hot" id="auto">Pick for me</button>
   </div>
-  <div class="why" id="why">Tap tiles to build your mix. Tiles marked <b>engine</b> render on your own computer; <b>AI</b> tiles come with a ready prompt for a video service.</div>
+  <div class="why" id="why">Tap tiles to build your mix. Tiles marked <b>engine</b> render on your own computer; <b>AI</b> tiles come with a ready prompt for a video service. Tiles marked <b>sketch</b> are quick code-drawn hints of the look, not finished art.</div>
 </header>
 <main id="g"></main>
 <button id="more">Show 20 more</button>
@@ -59,7 +59,7 @@ function tile(s) {
   el.innerHTML = (s.thumb
       ? `<img loading="lazy" src="${s.thumb}" alt="">`
       : `<div class="card" style="background:linear-gradient(160deg,hsl(${h} 55% 42%),hsl(${(h + 60) % 360} 50% 18%))">${s.name}</div>`)
-    + `<div class="n">${s.n}</div><div class="tag">${s.made === 'ai' ? 'AI' : 'engine'}</div>`
+    + `<div class="n">${s.n}</div><div class="tag">${s.made === 'ai' ? 'AI' : 'engine'}${s.preview === 'drawn' ? ' · sketch' : ''}</div>`
     + `<div class="l"><b>${s.name}</b><span>${s.suits}</span></div>`;
   el.title = s.look;
   el.onclick = () => { toggle(s.n); el.classList.toggle('on'); };

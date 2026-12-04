@@ -129,6 +129,7 @@ STYLES = [
 
 def main():
     here = Path(__file__).parent
+    drawn = set(json.loads((here / 'mock' / 'drawn.json').read_text())) if (here / 'mock' / 'drawn.json').exists() else set()
     styles = []
     for n, (name, made, suits, look) in enumerate(STYLES, start=1):
         rendered = sorted(here.glob(f'{n:02d}-*.jpg')) if n <= 12 else []
@@ -136,6 +137,7 @@ def main():
         thumb = rendered[0].name if rendered else (f'thumbs/{generated.name}' if generated.exists() else None)
         styles.append({
             'n': n, 'name': name, 'made': made, 'suits': suits, 'look': look, 'thumb': thumb,
+            'preview': None if not thumb else 'engine' if rendered or made != 'ai' and n in (32, 59, 63, 64) else 'drawn' if n in drawn else 'generated',
             'prompt': f'{look}. Vertical 9:16, about 4 seconds, one clear action, no text, no logos.' if made == 'ai' else None,
         })
     (here / 'styles.json').write_text(json.dumps(styles, indent=1, ensure_ascii=False) + '\n')

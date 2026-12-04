@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZACHDFILMSHOLI · what-if explainer shorts with Claude Code</title>
+<meta name="description" content="A Claude Code plugin that turns any what-if question into a fact-checked script and an animated 9:16 explainer short.">
+<meta property="og:title" content="What if the dinosaurs never went extinct?">
+<meta property="og:description" content="A 45-second explainer reel written, fact-checked and animated entirely in code with Claude Code.">
+<meta property="og:image" content="/reels/dinosaurs/poster.jpg">
+<meta property="og:type" content="video.other">
+<meta property="og:video" content="/reels/dinosaurs/dinosaurs_share.mp4">
+<style>
+  :root { --bg:#0e0f13; --panel:#171921; --line:#262a35; --ink:#eef0f5; --dim:#9aa1b2; --accent:#ffcf3f; --green:#59d88f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:var(--accent); }
+  .wrap { max-width:1080px; margin:0 auto; padding:56px 24px 80px; }
+  .hero { display:grid; grid-template-columns:minmax(0,1fr) 340px; gap:56px; align-items:center; }
+  @media (max-width:820px){ .hero { grid-template-columns:1fr; } .phone { margin:0 auto; } }
+  .tag { display:inline-block; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); border:1px solid var(--line); border-radius:999px; padding:4px 12px; }
+  h1 { font-size:clamp(34px,5vw,54px); line-height:1.08; margin:18px 0 16px; letter-spacing:-.02em; }
+  h1 em { font-style:normal; color:var(--accent); }
+  .lede { color:var(--dim); font-size:18px; max-width:52ch; }
+  .phone { width:340px; aspect-ratio:9/16; border-radius:34px; padding:10px; background:#000; border:1px solid var(--line); box-shadow:0 30px 80px rgba(0,0,0,.55); }
+  .phone video { width:100%; height:100%; border-radius:26px; display:block; object-fit:cover; background:#111; }
+  h2 { font-size:24px; margin:72px 0 18px; letter-spacing:-.01em; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:20px; }
+  .card b { display:block; margin-bottom:6px; }
+  .card span { color:var(--dim); font-size:15px; }
+  .num { color:var(--accent); font-weight:700; font-size:14px; }
+  pre { position:relative; margin:0 0 14px; background:#0a0b0e; border:1px solid var(--line); border-radius:12px; padding:16px 18px; overflow-x:auto; font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; color:#d8dce6; }
+  pre button { position:absolute; top:10px; right:10px; background:var(--panel); color:var(--dim); border:1px solid var(--line); border-radius:8px; padding:4px 10px; font-size:12px; cursor:pointer; }
+  pre button:hover { color:var(--ink); }
+  .note { color:var(--dim); font-size:15px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  td { padding:12px 10px; border-top:1px solid var(--line); vertical-align:top; }
+  td:first-child { width:110px; }
+  .pill { font-size:12px; font-weight:600; padding:2px 9px; border-radius:999px; white-space:nowrap; }
+  .fact { background:rgba(89,216,143,.12); color:var(--green); }
+  .hedge { background:rgba(255,207,63,.12); color:var(--accent); }
+  footer { margin-top:72px; padding-top:24px; border-top:1px solid var(--line); color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <div>
+      <span class="tag">Claude Code plugin</span>
+      <h1>Any “what if” question, turned into a <em>45-second explainer reel</em>.</h1>
+      <p class="lede">You give it a question. It writes a fact-checked script, voices it, and animates every frame in code: cartoon props, camera moves, captions and sound effects. The reel here was made that way.</p>
+      <p><a href="https://github.com/HMalepe/ZACHDFILMSHOLI">View the source on GitHub →</a></p>
+    </div>
+    <div class="phone">
+      <video src="/reels/dinosaurs/dinosaurs_share.mp4" poster="/reels/dinosaurs/poster.jpg" controls playsinline preload="metadata"></video>
+    </div>
+  </section>
+
+  <h2>How a reel gets made</h2>
+  <div class="steps">
+    <div class="card"><span class="num">01</span><b>Script</b><span>About 110 to 120 words. It opens on the hook, builds the mechanism, then pays it off. Every claim is checked, and theories are hedged.</span></div>
+    <div class="card"><span class="num">02</span><b>Voice and timing</b><span>A local text-to-speech voice, with each word aligned to the audio so cuts and captions land on the beat.</span></div>
+    <div class="card"><span class="num">03</span><b>Animation</b><span>Shots are drawn on canvas at 1080×1920, 30 fps, with whip transitions and a camera that keeps moving.</span></div>
+    <div class="card"><span class="num">04</span><b>Sound and render</b><span>Sound effects and music are generated in code, then mixed, rendered in parallel and muxed into an MP4.</span></div>
+  </div>
+
+  <h2>Install</h2>
+  <p class="note">In Claude Code:</p>
+  <pre><button>copy</button>/plugin marketplace add HMalepe/ZACHDFILMSHOLI
+/plugin install zachdfilms@zachdfilms-holi</pre>
+  <p class="note">Then install the animation engine once. It is <a href="https://github.com/artemnovitckii/claude-animation-skills">claude-animation-skills</a> by Artem Novitckii, MIT licensed. Read <code>kit/setup.sh</code> before you run it.</p>
+  <pre><button>copy</button>brew install ffmpeg node
+git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills
+cd ~/claude-animation-skills &amp;&amp; ./install.sh --voice</pre>
+  <p class="note">Usage: <code>/zachdfilms:zachdfilms what if the moon disappeared?</code></p>
+
+  <h2>Receipts: how the dinosaur script was checked</h2>
+  <table>
+    <tr><td><span class="pill fact">established</span></td><td>An asteroid struck about 66 million years ago, and roughly 75% of species were lost.</td></tr>
+    <tr><td><span class="pill hedge">hedged</span></td><td>A deeper-ocean impact might have caused a milder climate shock. This is debated, because the idea rests on how much soot and sulfur the rock at the impact site released, so the script says “scientists think”.</td></tr>
+    <tr><td><span class="pill hedge">hedged</span></td><td>No whales, horses or humans. It is a counterfactual, so the script says “probably”.</td></tr>
+    <tr><td><span class="pill hedge">scenario</span></td><td>The ice-age ending is a plausible scenario, not a finding.</td></tr>
+    <tr><td><span class="pill fact">established</span></td><td>Birds are dinosaurs.</td></tr>
+  </table>
+
+  <footer>Made by Holiday Malepe with Claude Code. A fan-style tool, not affiliated with Zack D. Films.</footer>
+</div>
+<script>
+  document.querySelectorAll('pre button').forEach(b => b.addEventListener('click', () => {
+    const text = b.parentElement.textContent.slice(b.textContent.length).trim();
+    navigator.clipboard.writeText(text).then(() => { b.textContent = 'copied'; setTimeout(() => b.textContent = 'copy', 1200); });
+  }));
+</script>
+</body>
+</html>

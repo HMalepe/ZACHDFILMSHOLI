@@ -21,10 +21,37 @@ before moving on:
 | 4. Realistic shots (only if used) | `templates/realistic-shot.md` | the generator prompts |
 | 5. Review | `templates/review.md` | stills, then the final cut |
 
-## 0. Read the request
-Arguments can carry the brief directly, e.g. `/zachdfilms style=low-poly length=30 what if the moon disappeared?`.
+## 0. Read the request, and show the style grid
+Arguments can carry the brief directly, e.g. `/zachdfilms style=1+4+8 length=30 what if the moon disappeared?`.
 Accepted keys: `style=`, `length=` (seconds), `voice=`, `tone=`, `mix=yes|no`. Anything missing gets a sensible default
 from the brief sheet. Do not ask for what you can pick yourself; ask only when the topic itself is unclear.
+
+**The user picks styles by number, not by name.** If the request names no style, show `styles/grid.jpg` (next to this
+file): open it, attach it, or send it with whatever file or image tool the session has. Give your recommendation for the
+topic in one line, e.g. "I'd do 1 + 4 + 8", and wait for the numbers. Never ask the user to type a style name.
+
+| # | Style | Role | Renderer |
+|---|---|---|---|
+| 1 | Stick figure | spine | `/stick-figure` |
+| 2 | 3D cartoon | spine | `/zach-d-films` |
+| 3 | Graph, light | insert | `/graph` (`"dark": false`) |
+| 4 | Graph, dark | insert | `/graph` (`"dark": true`) |
+| 5 | Map route | insert | `/map-route` |
+| 6 | Exploded view | insert | `/breakdown` |
+| 7 | Kurzgesagt space | insert | `/kurzgesagt` |
+| 8 | Low-poly PS1 | insert | `/low-poly` |
+| 9 | Minecraft voxel | insert | `/minecraft` |
+| 10 | Dan Koe line art | insert | `/dan-koe` |
+| 11 | Minimal line art | insert | `/minimalistic-graphics` |
+| 12 | Realistic | insert | AI-video prompts (stage 4) |
+
+Reading the answer:
+- "1 + 4 + 8" means a stick-figure spine with dark graph and low-poly inserts.
+- If no 1 or 2 is given, pick the spine yourself and say which.
+- A single insert number on its own ("8") means a short one-style piece built from that renderer.
+- "all" means you choose the inserts the script earns.
+
+`styles/grid.html` rebuilds the grid. Add a style by adding a 360x640 frame to `styles/` and a row to the list in the page.
 
 ## 1. Check the engine
 Look for `~/.claude/skills/stick-figure`, `~/.claude/skills/zach-d-films` and the quick skills (`graph`, `map-route`,

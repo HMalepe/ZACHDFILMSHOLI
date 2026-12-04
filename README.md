@@ -9,10 +9,11 @@ graph, map route, exploded view, Kurzgesagt space, low-poly, Minecraft voxel, Da
 and realistic shots made from the skill's AI-video prompts in a video service you choose.
 `plugins/zachdfilms/skills/zachdfilms/tools/splice.py` does the splicing, keeping the spine's audio.
 
-As the video comes together, the skill fills in five sheets with you (`plugins/zachdfilms/skills/zachdfilms/templates/`):
+You pick styles by number from a picture grid (`plugins/zachdfilms/skills/zachdfilms/styles/grid.jpg`), so you never
+need the names. As the video comes together, the skill fills in five sheets with you (`plugins/zachdfilms/skills/zachdfilms/templates/`):
 brief, script, shot sheet, realistic-shot prompts and review.
 ```
-/zachdfilms:zachdfilms style=stick-figure length=40 mix=yes what if the moon disappeared?
+/zachdfilms:zachdfilms style=1+4+8 length=40 what if the moon disappeared?
 ```
 
 ## Install the plugin

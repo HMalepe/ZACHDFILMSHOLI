@@ -34,6 +34,7 @@
   pre button { position:absolute; top:10px; right:10px; background:var(--panel); color:var(--dim); border:1px solid var(--line); border-radius:8px; padding:4px 10px; font-size:12px; cursor:pointer; }
   pre button:hover { color:var(--ink); }
   .note { color:var(--dim); font-size:15px; }
+  .grid { width:100%; border-radius:16px; border:1px solid var(--line); margin:12px 0; display:block; }
   .styles { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:12px; margin:16px 0; }
   .styles .card { padding:14px 16px; }
   .tabs { display:flex; gap:6px; margin:18px 0 12px; }
@@ -73,22 +74,11 @@
 
   <h2>Any style, one voiceover</h2>
   <p class="note">Each reel has a spine, the style that carries the voice and most of the shots. Inserts in other styles drop in where a number, a place or a "what's inside" moment earns one. They are spliced onto the same voiceover, so the captions and music stay in sync.</p>
-  <div class="styles">
-    <div class="card"><b>Stick figure</b><span>spine · ideas, history, science</span></div>
-    <div class="card"><b>3D cartoon</b><span>spine · "could X stop Y"</span></div>
-    <div class="card"><b>Graph</b><span>insert · any number in the script</span></div>
-    <div class="card"><b>Map route</b><span>insert · journeys, distances</span></div>
-    <div class="card"><b>Exploded view</b><span>insert · what's inside</span></div>
-    <div class="card"><b>Kurzgesagt space</b><span>insert · scale, planets</span></div>
-    <div class="card"><b>Low-poly PS1</b><span>insert · quiet, emotional beats</span></div>
-    <div class="card"><b>Minecraft voxel</b><span>insert · building step by step</span></div>
-    <div class="card"><b>Dan Koe line art</b><span>insert · choices, compounding</span></div>
-    <div class="card"><b>Minimal line art</b><span>insert · progress, a calm close</span></div>
-    <div class="card"><b>Realistic</b><span>insert · AI-video prompts, you generate the clips</span></div>
-  </div>
+  <a href="/plugins/zachdfilms/skills/zachdfilms/styles/grid.jpg"><img class="grid" src="/plugins/zachdfilms/skills/zachdfilms/styles/grid.jpg" alt="Twelve numbered style frames: 1 stick figure, 2 3D cartoon, 3 graph light, 4 graph dark, 5 map route, 6 exploded view, 7 Kurzgesagt space, 8 low-poly, 9 Minecraft voxel, 10 Dan Koe line art, 11 minimal line art, 12 realistic"></a>
+  <p class="note">You don't need the names: when you run the skill without a style, Claude shows this grid, suggests a mix for your topic, and you reply with numbers.</p>
   <p class="note">Example: the dinosaur reel with a graph insert at "about three quarters of all species" (10.4 s to 13.9 s): <a href="/reels/dinosaurs/inserts/dinosaurs_graph_insert.mp4">watch it</a>.</p>
   <p class="note">The skill walks you through five fill-in sheets as the video comes together: brief, script, shot sheet, realistic-shot prompts and review. Or put the brief in one line:</p>
-  <pre><button>copy</button>/zachdfilms:zachdfilms style=stick-figure length=40 mix=yes what if the moon disappeared?</pre>
+  <pre><button>copy</button>/zachdfilms:zachdfilms style=1+4+8 length=40 what if the moon disappeared?</pre>
 
   <h2>Install</h2>
   <p class="note">In Claude Code:</p>

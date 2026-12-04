@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/styles", "destination": "/plugins/zachdfilms/skills/zachdfilms/styles/gallery.html", "permanent": false }
+  ]
+}

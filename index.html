@@ -34,6 +34,8 @@
   pre button { position:absolute; top:10px; right:10px; background:var(--panel); color:var(--dim); border:1px solid var(--line); border-radius:8px; padding:4px 10px; font-size:12px; cursor:pointer; }
   pre button:hover { color:var(--ink); }
   .note { color:var(--dim); font-size:15px; }
+  .styles { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:12px; margin:16px 0; }
+  .styles .card { padding:14px 16px; }
   .tabs { display:flex; gap:6px; margin:18px 0 12px; }
   .tab { background:var(--panel); color:var(--dim); border:1px solid var(--line); border-radius:999px; padding:6px 16px; font:600 14px system-ui,sans-serif; cursor:pointer; }
   .tab.on { background:var(--accent); color:#111; border-color:var(--accent); }
@@ -52,7 +54,7 @@
   <section class="hero">
     <div>
       <span class="tag">Claude Code plugin</span>
-      <h1>Any “what if” question, turned into a <em>45-second explainer reel</em>.</h1>
+      <h1>Any “what if” question, turned into a <em>45-second explainer reel</em>, in any style.</h1>
       <p class="lede">You give it a question. It writes a fact-checked script, voices it, and animates every frame in code: cartoon props, camera moves, captions and sound effects. The reel here was made that way.</p>
       <p><a href="https://github.com/HMalepe/ZACHDFILMSHOLI">View the source on GitHub →</a></p>
     </div>
@@ -68,6 +70,25 @@
     <div class="card"><span class="num">03</span><b>Animation</b><span>Shots are drawn on canvas at 1080×1920, 30 fps, with whip transitions and a camera that keeps moving.</span></div>
     <div class="card"><span class="num">04</span><b>Sound and render</b><span>Sound effects and music are generated in code, then mixed, rendered in parallel and muxed into an MP4.</span></div>
   </div>
+
+  <h2>Any style, one voiceover</h2>
+  <p class="note">Each reel has a spine, the style that carries the voice and most of the shots. Inserts in other styles drop in where a number, a place or a "what's inside" moment earns one. They are spliced onto the same voiceover, so the captions and music stay in sync.</p>
+  <div class="styles">
+    <div class="card"><b>Stick figure</b><span>spine · ideas, history, science</span></div>
+    <div class="card"><b>3D cartoon</b><span>spine · "could X stop Y"</span></div>
+    <div class="card"><b>Graph</b><span>insert · any number in the script</span></div>
+    <div class="card"><b>Map route</b><span>insert · journeys, distances</span></div>
+    <div class="card"><b>Exploded view</b><span>insert · what's inside</span></div>
+    <div class="card"><b>Kurzgesagt space</b><span>insert · scale, planets</span></div>
+    <div class="card"><b>Low-poly PS1</b><span>insert · quiet, emotional beats</span></div>
+    <div class="card"><b>Minecraft voxel</b><span>insert · building step by step</span></div>
+    <div class="card"><b>Dan Koe line art</b><span>insert · choices, compounding</span></div>
+    <div class="card"><b>Minimal line art</b><span>insert · progress, a calm close</span></div>
+    <div class="card"><b>Realistic</b><span>insert · AI-video prompts, you generate the clips</span></div>
+  </div>
+  <p class="note">Example: the dinosaur reel with a graph insert at "about three quarters of all species" (10.4 s to 13.9 s): <a href="/reels/dinosaurs/inserts/dinosaurs_graph_insert.mp4">watch it</a>.</p>
+  <p class="note">The skill walks you through five fill-in sheets as the video comes together: brief, script, shot sheet, realistic-shot prompts and review. Or put the brief in one line:</p>
+  <pre><button>copy</button>/zachdfilms:zachdfilms style=stick-figure length=40 mix=yes what if the moon disappeared?</pre>
 
   <h2>Install</h2>
   <p class="note">In Claude Code:</p>
@@ -90,6 +111,7 @@ cd ~/claude-animation-skills &amp;&amp; ./install.sh --voice</pre>
     <p class="note">Step 2: in the Ubuntu terminal:</p>
     <pre><button>copy</button>sudo apt update &amp;&amp; sudo apt install -y ffmpeg git python3 python3-venv
 curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - &amp;&amp; sudo apt install -y nodejs
+echo 'export npm_config_onnxruntime_node_install_cuda=skip' &gt;&gt; ~/.bashrc &amp;&amp; source ~/.bashrc
 git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills
 cd ~/claude-animation-skills &amp;&amp; ./install.sh --voice</pre>
     <p class="note">Step 3: install and run Claude Code inside that same Ubuntu terminal, so it finds the skills in <code>~/.claude/skills</code>, then run the two <code>/plugin</code> commands above in it:</p>
@@ -99,6 +121,7 @@ claude</pre>
   <div class="os" data-os="linux" hidden>
     <pre><button>copy</button>sudo apt update &amp;&amp; sudo apt install -y ffmpeg git python3 python3-venv
 curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - &amp;&amp; sudo apt install -y nodejs
+echo 'export npm_config_onnxruntime_node_install_cuda=skip' &gt;&gt; ~/.bashrc &amp;&amp; source ~/.bashrc
 git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills
 cd ~/claude-animation-skills &amp;&amp; ./install.sh --voice</pre>
   </div>

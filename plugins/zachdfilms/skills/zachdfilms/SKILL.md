@@ -1,42 +1,97 @@
 ---
 name: zachdfilms
-description: Turn any "what if" question or topic into a fact-checked script and an animated 9:16 explainer short in the style of 3D cartoon "what if" channels. Use when the user types /zachdfilms or asks for a what-if video, a myth-busting short, a stickman or 3D cartoon explainer, or a faceless-channel script.
+description: Turn any "what if" question or topic into a fact-checked script and an animated 9:16 explainer short in any style. Stick figures, 3D cartoon, low-poly, Minecraft voxel, Kurzgesagt space, Dan Koe line art, minimal line art, graphs, map routes, exploded views, or realistic AI-video shots, alone or mixed in one reel. Use when the user types /zachdfilms or asks for a what-if video, an explainer reel, a myth-busting short, a faceless-channel script, or a reel in any of those styles.
 ---
 
-# /zachdfilms: "what if" explainer shorts
+# /zachdfilms: "what if" explainer shorts in any style
 
-This skill is a workflow wrapper. It writes and fact-checks the script, then hands the animation to the community
-[claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) engine (MIT licence, by Artem Novitckii).
-It is a fan-style tool and is not affiliated with Zack D. Films.
+This skill directs the reel. It writes and fact-checks the script, picks a style for every shot, and hands each shot to the
+right renderer: the community [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) engine
+(MIT licence, by Artem Novitckii), or an AI video generator for realistic shots. Then it splices everything onto one
+voiceover. It is a fan-style tool and is not affiliated with Zack D. Films.
 
-## 1. Check the engine is installed
-Look for `~/.claude/skills/zach-d-films` and `~/.claude/skills/stick-figure`.
+The fill-in prompt sheets are in `templates/` next to this file. Use them in order, and show each one, filled in, to the user
+before moving on:
 
-If they are missing, tell the user to install them. Do not run a third-party installer without their say-so, and read
-`kit/setup.sh` first (it uses npm, pip, cdnjs and GitHub releases and has no `sudo`):
+| Stage | Sheet | The user approves |
+|---|---|---|
+| 1. Brief | `templates/brief.md` | topic, style, length, tone |
+| 2. Script | `templates/script.md` | the voiceover and its sources |
+| 3. Shots | `templates/shot-sheet.md` | which style and visual each line gets |
+| 4. Realistic shots (only if used) | `templates/realistic-shot.md` | the generator prompts |
+| 5. Review | `templates/review.md` | stills, then the final cut |
+
+## 0. Read the request
+Arguments can carry the brief directly, e.g. `/zachdfilms style=low-poly length=30 what if the moon disappeared?`.
+Accepted keys: `style=`, `length=` (seconds), `voice=`, `tone=`, `mix=yes|no`. Anything missing gets a sensible default
+from the brief sheet. Do not ask for what you can pick yourself; ask only when the topic itself is unclear.
+
+## 1. Check the engine
+Look for `~/.claude/skills/stick-figure`, `~/.claude/skills/zach-d-films` and the quick skills (`graph`, `map-route`,
+`breakdown`, `kurzgesagt`, `low-poly`, `minecraft`, `dan-koe`, `minimalistic-graphics`).
+
+If they are missing, tell the user how to install them. Do not run a third-party installer without their say-so, and read
+`kit/setup.sh` first:
 
 ```
-brew install ffmpeg node
 git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills
 cd ~/claude-animation-skills && ./install.sh --voice     # --voice downloads about 1 GB of local voice models, once
 ```
 
-Needs ffmpeg, Node 18+, Python 3.9+. No API key is needed for the default free voice.
+It needs ffmpeg, Node 18+ and Python 3.9+, on macOS, Linux or WSL (not plain Windows: the scripts are bash). On Linux and
+WSL, run `export npm_config_onnxruntime_node_install_cuda=skip` first. Without it the HyperFrames renderer's install tries
+to download CUDA, fails without saying why, and every quick skill then stops at "render failed".
 
-## 2. Pick the format
-- `/stick-figure <topic>` for a stick-figure explainer reel (30 to 45 s). Best for "what if" questions and history or science.
-- `/zach-d-films <topic>` for a 3D cartoon "could X stop Y" short with characters and props.
+## 2. Pick the style
+Every reel has a **spine** and optional **inserts**.
+- The spine carries the voiceover, captions, music and most of the shots.
+- An insert is a 3 to 5 second shot in another style, spliced over the spine at the line it illustrates.
 
-## 3. Script (show it to the user before animating)
-- About 110 to 120 words for 38 to 40 seconds. One idea per sentence.
-- Structure: "what if" hook, the common belief, a turn on "But", examples that build, one shot that shows the mechanism, a payoff that answers the hook.
-- Check every claim against real sources. Hedge theories ("scientists think", "probably"). Never state speculation as fact and never invent citations.
+| Style asked for | Renderer | Role | Best for | Build time |
+|---|---|---|---|---|
+| stick figure, stickman, cartoon 2D | `/stick-figure` | spine | what-ifs, history, science, any story with people | a working session |
+| 3D cartoon, Zack D. Films style, "could X stop Y" | `/zach-d-films` | spine | physical what-ifs, impacts, people and props | a working session |
+| graph, stat, number count-up | `/graph` | insert | any number in the script ("75% of species") | ~10 s |
+| map, route, journey, A to B | `/map-route` | insert | travel, distances, migrations | ~1.5 min |
+| exploded view, what's inside, teardown | `/breakdown` | insert | how a device is built | ~1.5 min |
+| space, planets, Kurzgesagt | `/kurzgesagt` | insert | scale, planets, cosmic what-ifs | ~10 s |
+| low-poly, PS1, retro 3D | `/low-poly` | insert, or the whole reel for a short mood piece | emotional beats, quiet endings | ~1.5 min |
+| Minecraft, voxel, blocky, build | `/minecraft` | insert | building something step by step | ~1.5 min |
+| Dan Koe, line art, tree of choices | `/dan-koe` | insert | choices, compounding, a reflective close | ~10 s |
+| minimal, black and white, steps | `/minimalistic-graphics` | insert | progress, habits, a calm close | ~10 s |
+| realistic, cinematic, photoreal, live action | AI video generator (stage 4) | insert, or a spine of clips | real places, animals, events at real scale | depends on the service |
+
+Rules:
+- One spine per reel. With no style given, use `/stick-figure` for ideas and history, and `/zach-d-films` for physical "could X" questions.
+- At most one insert per 8 seconds, so the reel keeps one visual identity. A number, a place or a "what's inside" moment earns an insert; a plain sentence does not.
+- A one-style reel in a quick style (all low-poly, say) is a sequence of quick renders cut together on the voiceover. Tell the user that these renderers come with a fixed built-in scene (a dog on a train platform, a cottage, planets). Each one has a spec you can change, so new scenes mean editing its `template.html` with them, which is real work.
+- **Realistic 3D is not in the engine.** The engine draws cartoon and stylised looks in code. For photoreal shots, write generator prompts (stage 4); the user makes the clips in a service they have, such as Veo, Kling or Runway, or with any generation skill available in the session. Never pass generated footage off as real footage of an event.
+
+## 3. Script (fill `templates/script.md`)
+- About 110 to 120 words for 38 to 40 seconds, or about 3 words per second for other lengths. One idea per sentence.
+- Structure: "what if" hook, the common belief, a turn on "But", examples that build, one shot that shows the mechanism, and a payoff that answers the hook.
+- Check every claim against real sources and list them. Hedge theories ("scientists think", "probably"). Never state speculation as fact and never invent citations.
 - Captions are lowercase, 1 to 2 words. No em dashes on screen.
 
-## 4. Build and hand over
-Follow the engine skill's steps (voice, word alignment, shots, stills, sound, build). Always render still frames of the busiest
-moments and look at them before the full render. Deliver the MP4 and list which claims were hedged and why.
+## 4. Shot sheet (fill `templates/shot-sheet.md`)
+Give every line of the script one row: time, style, what is on screen, camera, caption and sound. Mark each insert with its
+renderer and spec file name. The user approves the sheet before anything is rendered.
+
+## 5. Build
+1. Build the spine with its engine skill's own steps: voice, word alignment, shots, stills, sound, render. The voiceover times from `words.json` are what the inserts line up to.
+2. Build each insert with its quick skill. Write `<name>.<skill>.json`, run that skill's `build.py`, look at its `.sheet.jpg`, and fix it before moving on.
+3. Splice the inserts onto the spine. The spine's audio is kept, so captions and music stay in sync:
+   ```
+   python3 "$SKILL_DIR/tools/splice.py" spine.mp4 final.mp4 --insert 10.4:13.9:gone.graph.mp4 --insert 33.3:37.4:ice.lowpoly.mp4
+   ```
+   `$SKILL_DIR` is this skill's folder. Each window should match a line or a phrase in `words.json`. The clip is scaled to fill the frame, then trimmed or held on its last frame to fit the window.
+4. The quick skills put their own text on screen. Where an insert sits under a spine caption, leave that caption out of the spine (`captions.json`), so two lines of text never stack.
+
+## 6. Review and hand over (fill `templates/review.md`)
+Always render stills of the busiest moments, and of each cut into and out of an insert, and look at them before the full
+render. Deliver the MP4. List every insert with its time, and which claims were hedged and why.
 
 ## Worked example
-`reels/dinosaurs/` in this repository is a finished reel, "What if the dinosaurs never went extinct": the script, the shot list,
-the dinosaur props and the sound design, plus a 720p render. It was built on top of the engine's template.
+`reels/dinosaurs/` in this repository is a finished stick-figure reel, "What if the dinosaurs never went extinct": the
+script, the shot list, the dinosaur props and the sound design, plus a 720p render. `reels/dinosaurs/inserts/` shows the same
+reel with a `/graph` insert spliced in at "about three quarters of all species".

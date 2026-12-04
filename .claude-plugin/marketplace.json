@@ -1,11 +1,14 @@
 {
   "name": "zachdfilms-holi",
-  "owner": { "name": "Holiday Malepe" },
+  "owner": {
+    "name": "Holiday Malepe"
+  },
   "plugins": [
     {
       "name": "zachdfilms",
       "source": "./plugins/zachdfilms",
-      "description": "Turn any 'what if' question into a researched script and an animated 9:16 explainer short, using the claude-animation-skills engine."
+      "description": "Turn any 'what if' question into a fact-checked script and an animated 9:16 explainer short in any style, from stick figures to low-poly to realistic AI-video inserts, using the claude-animation-skills engine.",
+      "version": "2.0.0"
     }
   ]
 }

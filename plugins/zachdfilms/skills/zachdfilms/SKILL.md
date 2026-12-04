@@ -1,6 +1,6 @@
 ---
 name: zachdfilms
-description: Turn any "what if" question or topic into a fact-checked script and an animated 9:16 explainer short in any style. Stick figures, 3D cartoon, low-poly, Minecraft voxel, Kurzgesagt space, Dan Koe line art, minimal line art, graphs, map routes, exploded views, or realistic AI-video shots, alone or mixed in one reel. Use when the user types /zachdfilms or asks for a what-if video, an explainer reel, a myth-busting short, a faceless-channel script, or a reel in any of those styles.
+description: Turn any "what if" question, topic or business into a fact-checked script and an animated 9:16 short in any of 112 styles, picked by number from pictures or chosen automatically for a business (autopilot). Stick figures, 3D cartoon, low-poly, Minecraft voxel, Kurzgesagt space, Dan Koe line art, minimal line art, graphs, map routes, exploded views, or realistic AI-video shots, alone or mixed in one reel. Use when the user types /zachdfilms or asks for a what-if video, an explainer reel, a myth-busting short, a faceless-channel script, or a reel in any of those styles.
 ---
 
 # /zachdfilms: "what if" explainer shorts in any style
@@ -11,7 +11,7 @@ right renderer: the community [claude-animation-skills](https://github.com/artem
 voiceover. It is a fan-style tool and is not affiliated with Zack D. Films.
 
 The fill-in prompt sheets are in `templates/` next to this file. Use them in order, and show each one, filled in, to the user
-before moving on:
+before moving on (in autopilot, fill them yourself and include them in the hand-over):
 
 | Stage | Sheet | The user approves |
 |---|---|---|
@@ -21,10 +21,40 @@ before moving on:
 | 4. Realistic shots (only if used) | `templates/realistic-shot.md` | the generator prompts |
 | 5. Review | `templates/review.md` | stills, then the final cut |
 
-## 0. Read the request
-Arguments can carry the brief directly, e.g. `/zachdfilms style=low-poly length=30 what if the moon disappeared?`.
-Accepted keys: `style=`, `length=` (seconds), `voice=`, `tone=`, `mix=yes|no`. Anything missing gets a sensible default
-from the brief sheet. Do not ask for what you can pick yourself; ask only when the topic itself is unclear.
+## 0. Read the request, and show styles as pictures
+Arguments can carry the brief directly, e.g. `/zachdfilms style=1+4+8 length=30 what if the moon disappeared?`.
+Accepted keys:
+- `style=`: numbers, e.g. `1+4+8`
+- `for=`: a business or audience, e.g. `for="coffee shop"`
+- `auto=yes`: autopilot, see below
+- `length=` (seconds), `voice=` and `tone=`
+
+Anything missing gets a sensible default from the brief sheet. Do not ask for what you can pick yourself; ask only when the
+topic itself is unclear.
+
+**The user picks styles by number from pictures, never by name.** There are 112 styles, listed in `styles/styles.json`.
+Each entry has a number, a name, `made` (`engine:<skill>` for styles rendered in code, `ai` for styles made in an AI
+video service), `suits` (the businesses and topics it fits), `look` (the visual recipe) and `prompt` (a ready generator
+prompt for `ai` styles).
+- With no style given, run `python3 "$SKILL_DIR/tools/pickgrid.py"`. With a business or topic, add `--for "<business>"`, which puts the best fits first and prints a suggested mix. Send the resulting `pick-page1.jpg` with whatever file or image tool the session has, give your pick in one line ("I'd do 22 + 4 + 52"), and wait for numbers.
+- "more" means `--page 2`, then 3, and so on, 20 styles a page. "show me neon ones" means `--search neon`.
+- On a website, `styles/gallery.html` does the same with infinite scroll, a search box and a "Pick for me" box (serve the folder, as it reads `styles.json`).
+- The quick 12-style grid for engine-only reels is `styles/grid.jpg`.
+
+Reading the answer:
+- "1 + 4 + 8" means a stick-figure spine with dark graph and low-poly inserts.
+- The first `engine` number becomes the spine. If no spine-capable number (1, 2 or 32) is given, use 1 for ideas and history and 2 for physical "could X" questions, and say which.
+- `ai` numbers become generated shots. Fill `templates/realistic-shot.md` from the style's `prompt` and the line it covers.
+- "all", "you pick" or "whatever looks best" means choose the mix the script and business earn.
+
+## Autopilot (`auto=yes`, or "just make it", "press play", "surprise me")
+The user wants the finished reel without being asked anything. Pick everything, like a waiter who knows the menu, and only
+come back with the result:
+1. Pick the styles from `pickgrid.py --for` (or the topic's own words), the length (40 s) and the voice yourself.
+2. Write the script and check every claim; the fact-check is never skipped. Hedge anything uncertain.
+3. Build the spine and the engine inserts, check the stills yourself and fix what is off.
+4. For `ai` styles you cannot generate in this session, build the reel with engine-only shots, and hand the generator prompts over at the end as an optional upgrade. Never stall waiting for clips.
+5. Deliver the MP4 with a short report: which styles you picked and why, the claims and their sources, what was hedged, and any optional AI-clip prompts.
 
 ## 1. Check the engine
 Look for `~/.claude/skills/stick-figure`, `~/.claude/skills/zach-d-films` and the quick skills (`graph`, `map-route`,

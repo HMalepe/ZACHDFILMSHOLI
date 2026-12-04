@@ -34,6 +34,9 @@
   pre button { position:absolute; top:10px; right:10px; background:var(--panel); color:var(--dim); border:1px solid var(--line); border-radius:8px; padding:4px 10px; font-size:12px; cursor:pointer; }
   pre button:hover { color:var(--ink); }
   .note { color:var(--dim); font-size:15px; }
+  .tabs { display:flex; gap:6px; margin:18px 0 12px; }
+  .tab { background:var(--panel); color:var(--dim); border:1px solid var(--line); border-radius:999px; padding:6px 16px; font:600 14px system-ui,sans-serif; cursor:pointer; }
+  .tab.on { background:var(--accent); color:#111; border-color:var(--accent); }
   table { width:100%; border-collapse:collapse; font-size:15px; }
   td { padding:12px 10px; border-top:1px solid var(--line); vertical-align:top; }
   td:first-child { width:110px; }
@@ -70,10 +73,35 @@
   <p class="note">In Claude Code:</p>
   <pre><button>copy</button>/plugin marketplace add HMalepe/ZACHDFILMSHOLI
 /plugin install zachdfilms@zachdfilms-holi</pre>
-  <p class="note">Then install the animation engine once. It is <a href="https://github.com/artemnovitckii/claude-animation-skills">claude-animation-skills</a> by Artem Novitckii, MIT licensed. Read <code>kit/setup.sh</code> before you run it.</p>
-  <pre><button>copy</button>brew install ffmpeg node
+  <p class="note">Then install the animation engine once. It is <a href="https://github.com/artemnovitckii/claude-animation-skills">claude-animation-skills</a> by Artem Novitckii, MIT licensed. Read <code>kit/setup.sh</code> before you run it. <code style="white-space:nowrap">--voice</code> downloads about 1 GB of local voice models and needs no API key.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab on" data-os="mac">macOS</button>
+    <button class="tab" data-os="win">Windows</button>
+    <button class="tab" data-os="linux">Linux</button>
+  </div>
+  <div class="os" data-os="mac">
+    <pre><button>copy</button>brew install ffmpeg node
 git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills
 cd ~/claude-animation-skills &amp;&amp; ./install.sh --voice</pre>
+  </div>
+  <div class="os" data-os="win" hidden>
+    <p class="note">The engine is a set of bash scripts, so on Windows it runs inside WSL (Ubuntu on Windows). Step 1: in PowerShell as administrator, then restart:</p>
+    <pre><button>copy</button>wsl --install</pre>
+    <p class="note">Step 2: in the Ubuntu terminal:</p>
+    <pre><button>copy</button>sudo apt update &amp;&amp; sudo apt install -y ffmpeg git python3 python3-venv
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - &amp;&amp; sudo apt install -y nodejs
+git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills
+cd ~/claude-animation-skills &amp;&amp; ./install.sh --voice</pre>
+    <p class="note">Step 3: install and run Claude Code inside that same Ubuntu terminal, so it finds the skills in <code>~/.claude/skills</code>, then run the two <code>/plugin</code> commands above in it:</p>
+    <pre><button>copy</button>curl -fsSL https://claude.ai/install.sh | bash
+claude</pre>
+  </div>
+  <div class="os" data-os="linux" hidden>
+    <pre><button>copy</button>sudo apt update &amp;&amp; sudo apt install -y ffmpeg git python3 python3-venv
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - &amp;&amp; sudo apt install -y nodejs
+git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills
+cd ~/claude-animation-skills &amp;&amp; ./install.sh --voice</pre>
+  </div>
   <p class="note">Usage: <code>/zachdfilms:zachdfilms what if the moon disappeared?</code></p>
 
   <h2>Receipts: how the dinosaur script was checked</h2>
@@ -88,6 +116,13 @@ cd ~/claude-animation-skills &amp;&amp; ./install.sh --voice</pre>
   <footer>Made by Holiday Malepe with Claude Code. A fan-style tool, not affiliated with Zack D. Films.</footer>
 </div>
 <script>
+  const pick = os => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.os === os));
+    document.querySelectorAll('.os').forEach(p => p.hidden = p.dataset.os !== os);
+  };
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => pick(t.dataset.os)));
+  const ua = navigator.userAgent;
+  pick(/Windows/.test(ua) ? 'win' : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux' : 'mac');
   document.querySelectorAll('pre button').forEach(b => b.addEventListener('click', () => {
     const text = b.parentElement.textContent.slice(b.textContent.length).trim();
     navigator.clipboard.writeText(text).then(() => { b.textContent = 'copied'; setTimeout(() => b.textContent = 'copy', 1200); });

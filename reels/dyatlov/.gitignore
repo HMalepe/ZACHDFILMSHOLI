@@ -1,5 +1,7 @@
 # build outputs and engine copies (make.sh recreates them)
-audio/
+audio/*
+!audio/vo.wav
+!audio/words_ref.json
 seg/
 stills/
 silent.mp4

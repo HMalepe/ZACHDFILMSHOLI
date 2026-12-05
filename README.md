@@ -1,5 +1,7 @@
 # ZACHDFILMSHOLI
 
+> **New here? Read [START_HERE.md](START_HERE.md), then [AGENTS.md](AGENTS.md).**
+
 A Claude Code plugin for turning any "what if" question into a fact-checked script and an animated 9:16 explainer short
 in any style, plus a finished example. Live page: https://zach-d-films-plugin.vercel.app
 

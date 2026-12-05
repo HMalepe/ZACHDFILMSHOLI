@@ -40,6 +40,10 @@ Unix-style Python venv, so they do not run in plain PowerShell. On Linux and WSL
 `export npm_config_onnxruntime_node_install_cuda=skip` before `install.sh`. Otherwise the renderer's install tries to download
 CUDA, fails without saying why, and every quick skill then stops at "render failed". The landing page lists the full Windows and Linux steps.
 
+**Narrate it yourself.** Open `/voice` (or `plugins/zachdfilms/skills/zachdfilms/tools/voice-practice.html`). It plays the AI
+reading of each script line, beeps, and records you. Retake lines until you like them, then export one `voice.wav`. Use it with
+`voice=own`. Your mic works on the deployed site (https) or on localhost.
+
 Read `kit/setup.sh` before running it. `--voice` downloads about 1 GB of local voice models and needs no API key.
 
 ## What is here

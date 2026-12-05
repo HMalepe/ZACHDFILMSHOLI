@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice practice · ZACHDFILMSHOLI</title>
+<style>
+  :root { --bg:#0e0f13; --panel:#171921; --line:#262a35; --ink:#eef0f5; --dim:#9aa1b2; --accent:#ffcf3f; --green:#59d88f; --red:#ff6b6b; }
+  * { box-sizing:border-box; }
+  input[type=range], input[type=checkbox] { accent-color:var(--accent); }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; padding-bottom:190px; }
+  a { color:var(--accent); }
+  header { border-bottom:1px solid var(--line); padding:14px 20px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+  header .wrap { padding:0; }
+  h1 { font-size:20px; margin:0; }
+  header p { margin:4px 0 0; color:var(--dim); font-size:14px; }
+  section { margin:18px 0; }
+  h2 { font-size:15px; color:var(--ink); margin:0 0 8px; font-weight:700; }
+  textarea { width:100%; min-height:110px; background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font:15px/1.45 system-ui,sans-serif; resize:vertical; }
+  button, select, input[type=range] { font-family:inherit; }
+  .ln, .opts, textarea, #dock button { border-radius:8px; }
+  button { background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:9px 13px; font:600 14px system-ui,sans-serif; cursor:pointer; }
+  button:hover { border-color:#3a4050; }
+  button:disabled { opacity:.4; cursor:default; }
+  button.hot { background:var(--accent); color:#111; border-color:var(--accent); }
+  button.rec { background:var(--red); color:#111; border-color:var(--red); }
+  select { background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:8px 10px; font-size:14px; max-width:100%; }
+  .bar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:8px; }
+  .opts { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px 18px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .opts label { display:flex; flex-direction:column; gap:4px; font-size:13px; color:var(--dim); }
+  .opts label.chk { flex-direction:row; align-items:center; gap:8px; color:var(--ink); font-size:14px; }
+  .opts output { color:var(--ink); }
+  .note { color:var(--dim); font-size:13px; margin:6px 0 0; }
+  #list { display:flex; flex-direction:column; gap:6px; }
+  .ln { display:grid; grid-template-columns:34px 1fr auto; gap:10px; align-items:center; background:var(--panel); border:2px solid transparent; border-radius:12px; padding:10px 12px; cursor:pointer; }
+  .ln.cur { border-color:var(--accent); }
+  .ln .n { color:var(--dim); font-weight:700; text-align:center; }
+  .ln .tx { font-size:16px; }
+  .ln .st { font-size:12px; color:var(--dim); text-align:right; white-space:nowrap; }
+  .ln.done .n { color:var(--green); }
+  .ln.done .st { color:var(--green); }
+  #dock { position:fixed; left:0; right:0; bottom:0; background:#14161d; border-top:1px solid var(--line); padding:12px 20px 16px; z-index:5; }
+  #dock .wrap { padding:0; }
+  #now { font-size:15px; margin:0 0 6px; min-height:22px; }
+  #meter { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:10px; }
+  #meter i { display:block; height:100%; width:0; background:var(--green); transition:width .05s linear; }
+  #dock .bar { margin-top:0; }
+  #dock .main { flex:1 1 220px; padding:13px 16px; font-size:16px; }
+  .keys { color:var(--dim); font-size:12px; margin-top:8px; }
+  kbd { background:var(--panel); border:1px solid var(--line); border-radius:5px; padding:0 5px; font:12px system-ui,sans-serif; }
+  audio { width:100%; margin-top:10px; }
+  .hide { display:none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Voice practice</h1>
+    <p>Hear the AI read a line, then say it yourself. Redo any line, then export your own voice, ready to drop into a reel.</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <section>
+    <h2>1. Script</h2>
+    <textarea id="script" placeholder="One line per sentence, or paste a script.json array."></textarea>
+    <div class="bar">
+      <button id="use" class="hot">Use this script</button>
+      <button data-reel="dinosaurs">Load dinosaurs</button>
+      <button data-reel="dyatlov">Load Dyatlov</button>
+      <button data-reel="zygote">Load zygote</button>
+      <button id="fileBtn">Open .json / .txt</button>
+      <input id="file" type="file" accept=".json,.txt,text/plain,application/json" class="hide">
+    </div>
+    <p class="note" id="loadNote"></p>
+  </section>
+
+  <section>
+    <h2>2. Settings</h2>
+    <div class="opts">
+      <label>AI voice (this device)
+        <select id="voice"></select>
+      </label>
+      <label>AI speed <output id="rateOut">1.0x</output>
+        <input id="rate" type="range" min="0.7" max="1.3" step="0.05" value="1">
+      </label>
+      <label>Gap between lines in the export <output id="gapOut">0.40 s</output>
+        <input id="gap" type="range" min="0.1" max="1.2" step="0.05" value="0.4">
+      </label>
+      <label>Or use your own guide audio (one file per line, in order)
+        <button id="guideBtn" type="button">Choose guide audio files</button>
+        <input id="guideFiles" type="file" accept="audio/*" multiple class="hide">
+        <span id="guideNote"></span>
+      </label>
+      <label class="chk"><input id="auto" type="checkbox" checked> After the AI line, beep and start recording</label>
+      <label class="chk"><input id="over" type="checkbox"> Record while the AI talks (headphones only)</label>
+      <label class="chk"><input id="back" type="checkbox" checked> Play my take back when I stop</label>
+      <label class="chk"><input id="adv" type="checkbox"> Go to the next line after playback</label>
+      <label class="chk"><input id="trim" type="checkbox" checked> Trim silence at the start and end</label>
+      <label class="chk"><input id="norm" type="checkbox" checked> Even out the volume on export</label>
+    </div>
+    <p class="note">The AI voice is whatever your phone or browser ships with. For a better guide, generate one audio file per line and load them above. Your mic needs a secure page (https) and your permission.</p>
+  </section>
+
+  <section>
+    <h2>3. Lines</h2>
+    <div id="list"></div>
+    <div class="bar">
+      <button id="expWav" disabled>Export voice.wav</button>
+      <button id="expZip" disabled>Export everything (.zip)</button>
+      <span class="note" id="expNote"></span>
+    </div>
+    <audio id="full" controls class="hide"></audio>
+  </section>
+</div>
+
+<div id="dock">
+  <div class="wrap">
+    <p id="now">Pick a script to start.</p>
+    <div id="meter"><i></i></div>
+    <div class="bar">
+      <button id="prev" title="Previous line">Prev</button>
+      <button id="main" class="main hot" disabled>Hear AI, then record</button>
+      <button id="ai" disabled>AI only</button>
+      <button id="mine" disabled>My take</button>
+      <button id="next" title="Next line">Next</button>
+    </div>
+    <div class="keys"><kbd>Space</kbd> hear AI then record, or stop &nbsp; <kbd>A</kbd> AI only &nbsp; <kbd>M</kbd> my take &nbsp; <kbd>N</kbd> / <kbd>P</kbd> next / previous &nbsp; <kbd>Esc</kbd> stop everything</div>
+  </div>
+</div>
+
+<script>
+(() => {
+'use strict';
+const $ = s => document.querySelector(s);
+const S = { lines: [], cur: 0, takes: new Map(), guides: [], guideDur: new Map(), key: '', mode: 'idle',
+            stream: null, rec: null, chunks: [], recStart: 0, playing: null, token: 0, meterRaf: 0, analyser: null };
+
+/* ---------- storage (IndexedDB, best effort) ---------- */
+const idb = {
+  db: null,
+  open() { return new Promise(res => { try { const r = indexedDB.open('voice-practice', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('takes');
+    r.onsuccess = () => { idb.db = r.result; res(true); }; r.onerror = () => res(false); } catch (e) { res(false); } }); },
+  run(mode, fn) { return new Promise(res => { if (!idb.db) return res(undefined); try {
+    const req = fn(idb.db.transaction('takes', mode).objectStore('takes'));
+    req.onsuccess = () => res(req.result); req.onerror = () => res(undefined); } catch (e) { res(undefined); } }); },
+  put(k, v) { return idb.run('readwrite', s => s.put(v, k)); },
+  get(k) { return idb.run('readonly', s => s.get(k)); },
+  del(k) { return idb.run('readwrite', s => s.delete(k)); }
+};
+const hash = str => { let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
+const tk = i => S.key + ':' + i;
+
+/* ---------- script ---------- */
+function parseScript(text) {
+  const t = text.trim();
+  if (t.startsWith('[')) {
+    try { const a = JSON.parse(t);
+      return a.map(x => typeof x === 'string' ? x : (x && (x.text || x.line || x.sentence)) || '').map(s => s.trim()).filter(Boolean);
+    } catch (e) { /* fall through to plain lines */ }
+  }
+  return t.split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+}
+async function setScript(lines) {
+  stopAll();
+  S.lines = lines; S.cur = 0; S.takes = new Map(); S.guideDur = new Map();
+  S.key = hash(lines.join('\n'));
+  for (let i = 0; i < lines.length; i++) { const v = await idb.get(tk(i)); if (v && v.blob) S.takes.set(i, v); }
+  render(); select(0);
+}
+
+/* ---------- rendering ---------- */
+const fmt = s => s.toFixed(1) + 's';
+function render() {
+  const list = $('#list'); list.textContent = '';
+  S.lines.forEach((text, i) => {
+    const row = document.createElement('div'); row.className = 'ln'; row.dataset.i = i;
+    const n = document.createElement('div'); n.className = 'n'; n.textContent = i + 1;
+    const tx = document.createElement('div'); tx.className = 'tx'; tx.textContent = text;
+    const st = document.createElement('div'); st.className = 'st';
+    row.append(n, tx, st); row.addEventListener('click', () => select(i)); list.append(row);
+  });
+  S.lines.forEach((_, i) => paintRow(i)); refresh();
+}
+function paintRow(i) {
+  const row = $('#list').children[i]; if (!row) return;
+  const take = S.takes.get(i), g = S.guideDur.get(i);
+  row.classList.toggle('done', !!take);
+  row.classList.toggle('cur', i === S.cur);
+  row.querySelector('.st').textContent = (take ? 'you ' + fmt(take.dur) : 'not recorded') + (g ? ' · AI ' + fmt(g) : '');
+}
+function refresh() {
+  const have = S.lines.length > 0, take = S.takes.has(S.cur), idle = S.mode === 'idle';
+  $('#main').disabled = !have || S.mode === 'busy';
+  $('#ai').disabled = !have || !idle;
+  $('#mine').disabled = !take || !idle;
+  $('#prev').disabled = !have || S.cur === 0 || !idle;
+  $('#next').disabled = !have || S.cur >= S.lines.length - 1 || !idle;
+  const n = S.takes.size;
+  $('#expWav').disabled = !n || !idle; $('#expZip').disabled = !n || !idle;
+  $('#expNote').textContent = have ? n + ' of ' + S.lines.length + ' lines recorded' : '';
+  const armed = S.armed === S.cur && idle;
+  $('#main').textContent = S.mode === 'recording' ? 'Stop recording' : (S.mode === 'guide' || S.mode === 'playing') ? 'Stop' : armed ? 'Record now' : take ? 'Retake: hear AI, then record' : 'Hear AI, then record';
+  $('#main').classList.toggle('rec', S.mode === 'recording'); $('#main').classList.toggle('hot', S.mode !== 'recording');
+}
+function say(msg) { $('#now').textContent = msg; }
+function select(i) {
+  if (S.mode !== 'idle') return;
+  S.cur = Math.max(0, Math.min(S.lines.length - 1, i)); S.armed = -1;
+  S.lines.forEach((_, k) => paintRow(k));
+  const row = $('#list').children[S.cur]; if (row) row.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  say(S.lines.length ? 'Line ' + (S.cur + 1) + ' of ' + S.lines.length + ': ' + S.lines[S.cur] : 'Pick a script to start.');
+  refresh();
+}
+
+/* ---------- AI guide ---------- */
+let voices = [];
+function loadVoices() {
+  if (!('speechSynthesis' in window)) { $('#voice').innerHTML = '<option>No built-in voice here</option>'; return; }
+  voices = speechSynthesis.getVoices();
+  const en = voices.filter(v => /^en/i.test(v.lang)), use = en.length ? en : voices;
+  const sel = $('#voice'), prev = sel.value; sel.textContent = '';
+  use.forEach(v => { const o = document.createElement('option'); o.value = v.voiceURI; o.textContent = v.name + ' (' + v.lang + ')'; sel.append(o); });
+  if (prev) sel.value = prev;
+  if (!use.length) sel.innerHTML = '<option>No built-in voice here</option>';
+}
+if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.addEventListener('voiceschanged', loadVoices); }
+
+function playGuide(i, volume = 1) {
+  const my = S.token;
+  return new Promise(resolve => {
+    const done = () => { S.playing = null; resolve(my === S.token); };
+    const g = S.guides[i];
+    if (g) {
+      const a = new Audio(URL.createObjectURL(g)); a.volume = volume;
+      S.playing = { stop: () => { a.pause(); resolve(false); S.playing = null; } };
+      a.addEventListener('loadedmetadata', () => { if (isFinite(a.duration)) { S.guideDur.set(i, a.duration); paintRow(i); } });
+      a.addEventListener('ended', done); a.addEventListener('error', () => { S.playing = null; resolve(false); });
+      a.play().catch(() => { S.playing = null; resolve(false); });
+      return;
+    }
+    if (!('speechSynthesis' in window) || !voices.length) { say('No built-in voice on this device. Load guide audio files in Settings.'); return resolve(false); }
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(S.lines[i]); u.volume = volume;
+    const v = voices.find(x => x.voiceURI === $('#voice').value); if (v) { u.voice = v; u.lang = v.lang; }
+    u.rate = +$('#rate').value;
+    let t0 = 0;
+    u.onstart = () => { t0 = performance.now(); };
+    u.onend = () => { if (t0) { S.guideDur.set(i, (performance.now() - t0) / 1000); paintRow(i); } done(); };
+    u.onerror = e => { S.playing = null; resolve(false); };
+    S.playing = { stop: () => { speechSynthesis.cancel(); resolve(false); S.playing = null; } };
+    speechSynthesis.speak(u);
+  });
+}
+function playMine(i) {
+  const take = S.takes.get(i); if (!take) return Promise.resolve(false);
+  return new Promise(resolve => {
+    const a = new Audio(URL.createObjectURL(take.blob));
+    S.playing = { stop: () => { a.pause(); resolve(false); S.playing = null; } };
+    a.addEventListener('ended', () => { S.playing = null; resolve(true); });
+    a.addEventListener('error', () => { S.playing = null; resolve(false); });
+    a.play().catch(() => { S.playing = null; resolve(false); });
+  });
+}
+let actx = null;
+function beep() {
+  return new Promise(res => {
+    try { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); if (actx.state === 'suspended') actx.resume();
+      const o = actx.createOscillator(), g = actx.createGain(); o.frequency.value = 880; g.gain.value = .15;
+      o.connect(g).connect(actx.destination); o.start(); o.stop(actx.currentTime + .12); o.onended = () => setTimeout(res, 220);
+    } catch (e) { res(); }
+  });
+}
+
+/* ---------- recording ---------- */
+async function mic() {
+  if (S.stream && S.stream.active) return S.stream;
+  S.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: false, channelCount: 1 } });
+  return S.stream;
+}
+function pickMime() {
+  if (typeof MediaRecorder === 'undefined') return '';
+  return ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm', 'audio/ogg;codecs=opus'].find(m => MediaRecorder.isTypeSupported(m)) || '';
+}
+function meterOn(stream) {
+  try { actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    const src = actx.createMediaStreamSource(stream); S.analyser = actx.createAnalyser(); S.analyser.fftSize = 1024; src.connect(S.analyser);
+    const buf = new Float32Array(S.analyser.fftSize), bar = $('#meter i');
+    const tick = () => { S.analyser.getFloatTimeDomainData(buf); let s = 0; for (const v of buf) s += v * v;
+      bar.style.width = Math.min(100, Math.sqrt(s / buf.length) * 400) + '%'; S.meterRaf = requestAnimationFrame(tick); };
+    tick(); S.meterNode = src;
+  } catch (e) { /* meter is optional */ }
+}
+function meterOff() { cancelAnimationFrame(S.meterRaf); $('#meter i').style.width = '0'; try { S.meterNode && S.meterNode.disconnect(); } catch (e) {} }
+async function startRec() {
+  const stream = await mic(), mime = pickMime();
+  S.rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined); S.chunks = [];
+  S.rec.ondataavailable = e => { if (e.data && e.data.size) S.chunks.push(e.data); };
+  S.rec.start(); S.recStart = performance.now(); S.mode = 'recording'; meterOn(stream);
+  const tick = () => { if (S.mode !== 'recording') return; say('Recording line ' + (S.cur + 1) + '  ' + fmt((performance.now() - S.recStart) / 1000) + '  (Space to stop)'); setTimeout(tick, 200); };
+  tick(); refresh();
+}
+function stopRec() {
+  return new Promise(res => {
+    const rec = S.rec; if (!rec || rec.state === 'inactive') return res(null);
+    rec.onstop = () => { const dur = (performance.now() - S.recStart) / 1000;
+      res({ blob: new Blob(S.chunks, { type: rec.mimeType || 'audio/webm' }), dur }); };
+    rec.stop();
+  });
+}
+async function finishRec() {
+  const i = S.cur, r = await stopRec(); meterOff(); S.mode = 'idle'; S.token++;
+  if (S.playing) S.playing.stop();
+  if (!r || r.dur < 0.3) { say('That was too short. Try again.'); refresh(); return; }
+  S.takes.set(i, r); await idb.put(tk(i), r); paintRow(i); refresh();
+  if ($('#back').checked) { S.mode = 'playing'; refresh(); say('Playing your take of line ' + (i + 1) + '…'); const ok = await playMine(i); S.mode = 'idle';
+    if (ok && $('#adv').checked && i < S.lines.length - 1) { select(i + 1); return; } }
+  say('Saved line ' + (i + 1) + ' (' + fmt(r.dur) + '). Space to retake, N for the next line.'); refresh();
+}
+
+/* ---------- actions ---------- */
+async function stopAll() {
+  S.token++; S.armed = -1; if (S.playing) S.playing.stop();
+  if (S.mode === 'recording') { await stopRec(); meterOff(); }
+  S.mode = 'idle'; refresh();
+}
+async function main() {
+  if (S.mode === 'recording') return finishRec();
+  if (S.mode === 'guide' || S.mode === 'playing') { await stopAll(); say('Stopped.'); return; }
+  if (S.mode !== 'idle' || !S.lines.length) return;
+  const i = S.cur; S.token++; const my = S.token, wasArmed = S.armed === i; S.armed = -1;
+  try { await mic(); } catch (e) { say('Mic blocked: ' + (e && e.message || 'allow the microphone for this page') + '. It needs https and your permission.'); return; }
+  if (wasArmed) { await beep(); if (my === S.token) await startRec(); return; }
+  if ($('#over').checked) {
+    S.mode = 'guide'; refresh(); say('Recording while the AI reads line ' + (i + 1) + '…');
+    await startRec(); const ok = await playGuide(i, .6);
+    if (my === S.token && S.mode === 'recording') await finishRec(); return;
+  }
+  S.mode = 'guide'; refresh(); say('AI reading line ' + (i + 1) + '…');
+  const ok = await playGuide(i);
+  if (!ok || my !== S.token) { S.mode = 'idle'; refresh(); return; }
+  if (!$('#auto').checked) { S.mode = 'idle'; say('Your turn. Press Space to record line ' + (i + 1) + '.'); refresh(); S.armed = i; return; }
+  await beep(); if (my !== S.token) { S.mode = 'idle'; refresh(); return; }
+  await startRec();
+}
+async function aiOnly() {
+  if (S.mode !== 'idle' || !S.lines.length) return;
+  S.token++; S.mode = 'guide'; refresh(); say('AI reading line ' + (S.cur + 1) + '…');
+  await playGuide(S.cur); S.mode = 'idle'; say('Line ' + (S.cur + 1) + ' of ' + S.lines.length + ': ' + S.lines[S.cur]); refresh();
+}
+async function mineOnly() {
+  if (S.mode !== 'idle' || !S.takes.has(S.cur)) return;
+  S.token++; S.mode = 'playing'; refresh(); say('Playing your take of line ' + (S.cur + 1) + '…');
+  await playMine(S.cur); S.mode = 'idle'; say('Line ' + (S.cur + 1) + ' of ' + S.lines.length + ': ' + S.lines[S.cur]); refresh();
+}
+
+/* ---------- export ---------- */
+const SR = 44100;
+async function decodeTake(blob) {
+  const ctx = new (window.AudioContext || window.webkitAudioContext)({ sampleRate: SR });
+  try { const ab = await ctx.decodeAudioData(await blob.arrayBuffer()); const n = ab.length, out = new Float32Array(n);
+    for (let c = 0; c < ab.numberOfChannels; c++) { const d = ab.getChannelData(c); for (let k = 0; k < n; k++) out[k] += d[k] / ab.numberOfChannels; }
+    if (ab.sampleRate === SR) return out;
+    const off = new OfflineAudioContext(1, Math.ceil(n * SR / ab.sampleRate), SR), b = off.createBuffer(1, n, ab.sampleRate); b.copyToChannel(out, 0);
+    const s = off.createBufferSource(); s.buffer = b; s.connect(off.destination); s.start(); return (await off.startRendering()).getChannelData(0);
+  } finally { ctx.close && ctx.close(); }
+}
+function trimSilence(x) {
+  const thr = Math.pow(10, -45 / 20), pad = Math.round(.08 * SR);
+  let a = 0, b = x.length - 1; while (a < b && Math.abs(x[a]) < thr) a++; while (b > a && Math.abs(x[b]) < thr) b--;
+  if (b - a < SR * .1) return x;
+  return x.slice(Math.max(0, a - pad), Math.min(x.length, b + pad));
+}
+function wav(samples) {
+  const n = samples.length, buf = new ArrayBuffer(44 + n * 2), v = new DataView(buf), w = (o, s) => { for (let k = 0; k < s.length; k++) v.setUint8(o + k, s.charCodeAt(k)); };
+  w(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, SR, true); v.setUint32(28, SR * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n * 2, true);
+  for (let k = 0; k < n; k++) { const s = Math.max(-1, Math.min(1, samples[k])); v.setInt16(44 + k * 2, s < 0 ? s * 0x8000 : s * 0x7fff, true); }
+  return new Uint8Array(buf);
+}
+async function build() {
+  const gap = Math.round(+$('#gap').value * SR), idx = [...S.takes.keys()].sort((a, b) => a - b), parts = [];
+  for (const i of idx) { let x = await decodeTake(S.takes.get(i).blob); if ($('#trim').checked) x = trimSilence(x); parts.push({ i, x }); }
+  let peak = 0; if ($('#norm').checked) { for (const p of parts) for (let k = 0; k < p.x.length; k += 1) { const a = Math.abs(p.x[k]); if (a > peak) peak = a; } }
+  const gain = $('#norm').checked && peak > 0 ? .89 / peak : 1;
+  const total = parts.reduce((a, p) => a + p.x.length, 0) + gap * Math.max(0, parts.length - 1), all = new Float32Array(total), lines = [];
+  let pos = 0;
+  parts.forEach((p, k) => { for (let j = 0; j < p.x.length; j++) all[pos + j] = p.x[j] * gain;
+    const nn = String(p.i + 1).padStart(2, '0');
+    lines.push({ n: p.i + 1, text: S.lines[p.i], start: +(pos / SR).toFixed(3), end: +((pos + p.x.length) / SR).toFixed(3), file: 'takes/' + nn + '.wav' });
+    p.wav = wav(p.x.map(v => v * gain)); p.name = 'takes/' + nn + '.wav'; pos += p.x.length + (k < parts.length - 1 ? gap : 0); });
+  const timing = { sampleRate: SR, gapSeconds: gap / SR, totalSeconds: +(total / SR).toFixed(3), allLinesRecorded: parts.length === S.lines.length, lines };
+  return { main: wav(all), parts, timing };
+}
+function save(blob, name) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); setTimeout(() => { a.remove(); URL.revokeObjectURL(a.href); }, 4000); }
+const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+const crc32 = u => { let c = 0xffffffff; for (let i = 0; i < u.length; i++) c = CRC[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+function zip(files) {
+  const enc = new TextEncoder(), body = [], cen = []; let off = 0;
+  for (const f of files) {
+    const nm = enc.encode(f.name), crc = crc32(f.data), sz = f.data.length;
+    const lh = new DataView(new ArrayBuffer(30)); lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(12, 0x21, true);
+    lh.setUint32(14, crc, true); lh.setUint32(18, sz, true); lh.setUint32(22, sz, true); lh.setUint16(26, nm.length, true);
+    body.push(new Uint8Array(lh.buffer), nm, f.data);
+    const ch = new DataView(new ArrayBuffer(46)); ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true); ch.setUint16(14, 0x21, true);
+    ch.setUint32(16, crc, true); ch.setUint32(20, sz, true); ch.setUint32(24, sz, true); ch.setUint16(28, nm.length, true); ch.setUint32(42, off, true);
+    cen.push(new Uint8Array(ch.buffer), nm); off += 30 + nm.length + sz;
+  }
+  const cd = cen.reduce((a, p) => a + p.length, 0), end = new DataView(new ArrayBuffer(22));
+  end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true); end.setUint32(12, cd, true); end.setUint32(16, off, true);
+  return new Blob([...body, ...cen, new Uint8Array(end.buffer)], { type: 'application/zip' });
+}
+async function exportNow(asZip) {
+  if (S.mode !== 'idle' || !S.takes.size) return;
+  S.mode = 'busy'; refresh(); say('Building your voice file…');
+  try {
+    const r = await build(), mainBlob = new Blob([r.main], { type: 'audio/wav' });
+    const full = $('#full'); full.src = URL.createObjectURL(mainBlob); full.classList.remove('hide');
+    if (asZip) {
+      const enc = new TextEncoder(), files = [{ name: 'voice.wav', data: r.main }, { name: 'voice-timing.json', data: enc.encode(JSON.stringify(r.timing, null, 2)) },
+        { name: 'script.txt', data: enc.encode(S.lines.join('\n') + '\n') }, ...r.parts.map(p => ({ name: p.name, data: p.wav }))];
+      save(zip(files), 'my-voice.zip');
+    } else save(mainBlob, 'voice.wav');
+    say('Done: ' + r.timing.totalSeconds.toFixed(1) + ' s of your voice' + (r.timing.allLinesRecorded ? '.' : ' (some lines not recorded yet).'));
+  } catch (e) { say('Export failed: ' + (e && e.message || e)); }
+  S.mode = 'idle'; refresh();
+}
+
+/* ---------- wiring ---------- */
+$('#use').onclick = () => { const l = parseScript($('#script').value); if (!l.length) return say('Paste a script first.'); setScript(l); };
+document.querySelectorAll('[data-reel]').forEach(b => b.onclick = async () => {
+  try { const r = await fetch('/reels/' + b.dataset.reel + '/script.json'); if (!r.ok) throw new Error(r.status);
+    const l = parseScript(await r.text()); $('#script').value = l.join('\n'); $('#loadNote').textContent = 'Loaded ' + l.length + ' lines.'; setScript(l);
+  } catch (e) { $('#loadNote').textContent = 'Could not load that reel here. Open this page from the site, or paste the script.'; }
+});
+$('#fileBtn').onclick = () => $('#file').click();
+$('#file').onchange = async e => { const f = e.target.files[0]; if (!f) return; const l = parseScript(await f.text()); $('#script').value = l.join('\n'); setScript(l); e.target.value = ''; };
+$('#guideBtn').onclick = () => $('#guideFiles').click();
+$('#guideFiles').onchange = e => {
+  S.guides = [...e.target.files].sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
+  $('#guideNote').textContent = S.guides.length + ' guide files loaded. They play in name order, one per line.';
+  if (S.lines.length && S.guides.length !== S.lines.length) $('#guideNote').textContent += ' You have ' + S.lines.length + ' lines.';
+};
+$('#rate').oninput = e => { $('#rateOut').textContent = (+e.target.value).toFixed(2).replace(/0$/, '') + 'x'; };
+$('#gap').oninput = e => { $('#gapOut').textContent = (+e.target.value).toFixed(2) + ' s'; };
+$('#main').onclick = main; $('#ai').onclick = aiOnly; $('#mine').onclick = mineOnly;
+$('#prev').onclick = () => select(S.cur - 1); $('#next').onclick = () => select(S.cur + 1);
+$('#expWav').onclick = () => exportNow(false); $('#expZip').onclick = () => exportNow(true);
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('button'); if (b) b.blur(); });
+$('#rate').onchange = $('#gap').onchange = e => e.target.blur();
+document.addEventListener('keydown', e => {
+  if (/^(TEXTAREA|INPUT|SELECT|BUTTON)$/.test(e.target.tagName)) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key.toLowerCase();
+  if (k === ' ') { e.preventDefault(); main(); }
+  else if (k === 'escape') stopAll().then(() => say('Stopped.'));
+  else if (k === 'a') aiOnly();
+  else if (k === 'm') mineOnly();
+  else if (k === 'n' || k === 'arrowright' || k === 'arrowdown') { e.preventDefault(); select(S.cur + 1); }
+  else if (k === 'p' || k === 'arrowleft' || k === 'arrowup') { e.preventDefault(); select(S.cur - 1); }
+});
+idb.open();
+window.__voicePractice = S; /* handy for debugging in the console */
+})();
+</script>
+</body>
+</html>

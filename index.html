@@ -47,6 +47,15 @@
   .fact { background:rgba(89,216,143,.12); color:var(--green); }
   .hedge { background:rgba(255,207,63,.12); color:var(--accent); }
   footer { margin-top:72px; padding-top:24px; border-top:1px solid var(--line); color:var(--dim); font-size:14px; }
+  .eps { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:18px; margin-top:8px; }
+  .ep { background:var(--panel); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; }
+  .ep video { width:100%; aspect-ratio:9/16; object-fit:cover; display:block; background:#000; }
+  .ep .body { padding:14px 16px 16px; }
+  .ep .series { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  .ep b { display:block; font-size:17px; line-height:1.3; margin:4px 0 6px; }
+  .ep .hook { color:var(--dim); font-size:14px; font-style:italic; }
+  .ep .meta { color:var(--dim); font-size:13px; margin-top:10px; display:flex; justify-content:space-between; gap:8px; }
+  .filters { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 14px; }
 </style>
 </head>
 <body>
@@ -56,13 +65,42 @@
     <div>
       <span class="tag">Claude Code plugin</span>
       <h1>Any “what if” question, turned into a <em>45-second explainer reel</em>, in any style.</h1>
-      <p class="lede">You give it a question. It writes a fact-checked script, voices it, and animates every frame in code: cartoon props, camera moves, captions and sound effects. The reel here was made that way.</p>
+      <p class="lede">You give it a question. It writes a fact-checked script, voices it, and animates every frame in code: cartoon props, camera moves, captions and sound effects. The reel here was made that way. <a href="#episodes">See every episode ↓</a></p>
       <p><a href="https://github.com/HMalepe/ZACHDFILMSHOLI">View the source on GitHub →</a></p>
     </div>
     <div class="phone">
       <video src="/reels/dinosaurs/dinosaurs_share.mp4" poster="/reels/dinosaurs/poster.jpg" controls playsinline preload="metadata"></video>
     </div>
   </section>
+
+  <h2 id="episodes">Episodes</h2>
+  <p class="note">Every reel made with the plugin, newest first. Each one links to its script, sources and shot notes.</p>
+  <div class="filters" id="epf"></div>
+  <div class="eps" id="eps"></div>
+  <script>
+  (function () {
+    const box = document.getElementById('eps'), bar = document.getElementById('epf');
+    let all = [], pick = 'All';
+    function card(e) {
+      const d = document.createElement('div'); d.className = 'ep';
+      d.innerHTML = `<video src="${e.video}" poster="${e.poster}" controls playsinline preload="none"></video>
+        <div class="body"><div class="series">${e.series}</div><b>${e.title}</b><div class="hook">“${e.hook}”</div>
+        <div class="meta"><span>${e.seconds} s · style ${e.styles}</span><a href="${e.notes}">script →</a></div></div>`;
+      d.querySelector('video').addEventListener('play', ev => box.querySelectorAll('video').forEach(v => v !== ev.target && v.pause()));
+      return d;
+    }
+    function draw() {
+      box.innerHTML = ''; all.filter(e => pick === 'All' || e.series.replace(/ #\d+$/, '') === pick).forEach(e => box.appendChild(card(e)));
+      bar.querySelectorAll('.tab').forEach(b => b.classList.toggle('on', b.textContent === pick));
+    }
+    fetch('/reels/episodes.json').then(r => r.json()).then(list => {
+      all = list;
+      const series = ['All', ...new Set(list.map(e => e.series.replace(/ #\d+$/, '')))];
+      if (series.length > 2) series.forEach(sr => { const b = document.createElement('button'); b.className = 'tab'; b.textContent = sr; b.onclick = () => { pick = sr; draw(); }; bar.appendChild(b); });
+      draw();
+    });
+  })();
+  </script>
 
   <h2>How a reel gets made</h2>
   <div class="steps">

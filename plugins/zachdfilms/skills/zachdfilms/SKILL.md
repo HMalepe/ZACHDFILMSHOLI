@@ -121,6 +121,11 @@ renderer and spec file name. The user approves the sheet before anything is rend
 Always render stills of the busiest moments, and of each cut into and out of an insert, and look at them before the full
 render. Deliver the MP4. List every insert with its time, and which claims were hedged and why.
 
+**Publish it to the episode page.** When the reel lives in this repository (`reels/<slug>/`), also:
+1. Make a 720p copy, `reels/<slug>/<slug>_share.mp4` (`ffmpeg -i <slug>.mp4 -vf scale=720:1280 -c:v libx264 -crf 26 -c:a aac -b:a 128k -movflags +faststart <slug>_share.mp4`), and a `poster.jpg` from the hook frame.
+2. Add an entry at the **top** of `reels/episodes.json`: `slug`, `title`, `series` (e.g. "Campfire Stories #2" or "Explainers"), `hook`, `seconds`, `styles`, `video`, `poster` and `notes` (a link to the reel's script and sources).
+3. Keep the full-size MP4 out of git (list it in the reel's `.gitignore`). The landing page reads `episodes.json`, so the episode shows up there once it is merged.
+
 ## Worked example
 `reels/dinosaurs/` in this repository is a finished stick-figure reel, "What if the dinosaurs never went extinct": the
 script, the shot list, the dinosaur props and the sound design, plus a 720p render. `reels/dinosaurs/inserts/` shows the same

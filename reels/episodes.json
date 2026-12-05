@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "dyatlov",
+    "title": "Dyatlov Pass, 1959",
+    "series": "Campfire Stories #1",
+    "hook": "Nine hikers cut their way out of their own tent. Why?",
+    "seconds": 73,
+    "styles": "1 stick figure, at night",
+    "video": "/reels/dyatlov/dyatlov_share.mp4",
+    "poster": "/reels/dyatlov/poster.jpg",
+    "notes": "https://github.com/HMalepe/ZACHDFILMSHOLI/blob/main/reels/dyatlov/README.md"
+  },
+  {
+    "slug": "zygote",
+    "title": "How a baby is made: zygote to embryo",
+    "series": "Explainers",
+    "hook": "You were once a single cell, about the size of a full stop.",
+    "seconds": 46,
+    "styles": "1 stick figure, with prompts for 58 and 85",
+    "video": "/reels/zygote/zygote_share.mp4",
+    "poster": "/reels/zygote/poster.jpg",
+    "notes": "https://github.com/HMalepe/ZACHDFILMSHOLI/blob/main/reels/zygote/plan.md"
+  },
+  {
+    "slug": "dinosaurs",
+    "title": "What if the dinosaurs never went extinct?",
+    "series": "Explainers",
+    "hook": "They never went extinct. They're singing outside your window.",
+    "seconds": 46,
+    "styles": "1 stick figure",
+    "video": "/reels/dinosaurs/dinosaurs_share.mp4",
+    "poster": "/reels/dinosaurs/poster.jpg",
+    "notes": "https://github.com/HMalepe/ZACHDFILMSHOLI/blob/main/reels/dinosaurs/README.md"
+  }
+]

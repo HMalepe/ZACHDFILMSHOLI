@@ -28,7 +28,8 @@ Accepted keys:
 - `for=`: a business or audience, e.g. `for="coffee shop"`
 - `auto=yes`: autopilot, see below
 - `length=` (seconds), `voice=` and `tone=`
-- `voice=own`: the user reads the script in their own voice instead of the AI voice, see "Own voice" below
+- `voice=none`: no voiceover at all. The user records the voice in CapCut or another editor. See "No voiceover" below
+- `voice=own`: the user reads the script in their own voice and the engine builds the reel around it, see "Own voice" below
 
 Anything missing gets a sensible default from the brief sheet. Do not ask for what you can pick yourself; ask only when the
 topic itself is unclear.
@@ -104,15 +105,29 @@ Rules:
 - Check every claim against real sources and list them. Hedge theories ("scientists think", "probably"). Never state speculation as fact and never invent citations.
 - Captions are lowercase, 1 to 2 words. No em dashes on screen.
 
+## No voiceover (`voice=none`)
+When the user will record the voice elsewhere (CapCut, say), give them a clean file: picture, music and sound effects, with no
+voice and no burned-in captions, so their own captions and voice go on top.
+```
+bash plugins/zachdfilms/skills/zachdfilms/tools/novoice.sh reels/<name>      # 1080 px wide
+WIDTH=720 bash plugins/zachdfilms/skills/zachdfilms/tools/novoice.sh reels/<name>
+```
+It writes `reels/<name>/<name>_novoice.mp4`. Tell the user two things:
+- The picture runs at the pace the shots were timed to. If their voice is slower or faster, the shots will not line up. Then use
+  `voice=own` instead, which re-times the shots to their take.
+- The music bed is quiet on purpose (about -30 dB average) so a voice sits on top of it.
+
+Every new reel gets one: build it with `novoice.sh` at `WIDTH=720`, keep the file in git (about 7 MB), and set `novoice` in
+its `episodes.json` entry. The landing page then shows "Download without voiceover" on that reel's card.
+
 ## Own voice (`voice=own`)
-When the user wants to narrate the reel themselves, send them to the practice page (`/voice` on the site, or
-`tools/voice-practice.html` opened in a browser). Load `reels/<name>/script.json`; for each line the page plays an AI
-guide, beeps, and records the user's take. They can retake any line and export `voice.wav` (one file, 44.1 kHz mono) or a
-zip with `voice-timing.json` and one WAV per line.
-- Do not render until they hand back `voice.wav`. Then use it in place of the generated voice and run the engine's word
-  alignment on it so `words.json` matches their timing.
-- Not verified: whether the engine takes an external audio file in place of its own voice step. Check its skill before
-  promising this. If it does not, keep the AI voice for the render and use their takes as the reference read.
+When the user wants to narrate the reel themselves and have the shots follow their pace, send them to the practice page
+(`/voice` on the site, or `tools/voice-practice.html` opened in a browser). Load `reels/<name>/script.json`; for each line the
+page plays an AI guide, beeps, and records the user's take. They can retake any line and export `voice.wav` (one file,
+44.1 kHz mono) or a zip with `voice-timing.json` and one WAV per line.
+- Then run the engine with their recording: `bash $ENGINE/make.sh reels/<name> path/to/voice.wav`. The engine's `make.sh`
+  takes a recording as its second argument, trims the silence, aligns the words and re-times the shots to it. (Read from the
+  engine's source, not yet run on a real recording.)
 - The guide voice is the browser's built-in one. For a better guide, generate one audio file per line from the script and
   load them in the page's settings.
 
@@ -136,7 +151,7 @@ render. Deliver the MP4. List every insert with its time, and which claims were 
 
 **Publish it to the episode page.** When the reel lives in this repository (`reels/<slug>/`), also:
 1. Make a 720p copy, `reels/<slug>/<slug>_share.mp4` (`ffmpeg -i <slug>.mp4 -vf scale=720:1280 -c:v libx264 -crf 26 -c:a aac -b:a 128k -movflags +faststart <slug>_share.mp4`), and a `poster.jpg` from the hook frame.
-2. Add an entry at the **top** of `reels/episodes.json`: `slug`, `title`, `series` (e.g. "Campfire Stories #2" or "Explainers"), `hook`, `seconds`, `styles`, `video`, `poster` and `notes` (a link to the reel's script and sources).
+2. Add an entry at the **top** of `reels/episodes.json`: `slug`, `title`, `series` (e.g. "Campfire Stories #2" or "Explainers"), `hook`, `seconds`, `styles`, `video`, `novoice` (the no-voiceover MP4, see "No voiceover"), `poster` and `notes` (a link to the reel's script and sources).
 3. Keep the full-size MP4 out of git (list it in the reel's `.gitignore`). The landing page reads `episodes.json`, so the episode shows up there once it is merged.
 
 ## Worked example

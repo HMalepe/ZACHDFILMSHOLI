@@ -54,6 +54,8 @@
   .ep .series { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); font-weight:700; }
   .ep b { display:block; font-size:17px; line-height:1.3; margin:4px 0 6px; }
   .ep .hook { color:var(--dim); font-size:14px; font-style:italic; }
+  .ep .dl { display:block; margin-top:12px; padding:9px 12px; border:1px solid var(--line); border-radius:8px; color:var(--ink); font-weight:600; font-size:14px; text-decoration:none; text-align:center; }
+  .ep .dl:hover { border-color:var(--accent); color:var(--accent); }
   .ep .meta { color:var(--dim); font-size:13px; margin-top:10px; display:flex; justify-content:space-between; gap:8px; }
   .filters { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 14px; }
 </style>
@@ -66,7 +68,7 @@
       <span class="tag">Claude Code plugin</span>
       <h1>Any “what if” question, turned into a <em>45-second explainer reel</em>, in any style.</h1>
       <p class="lede">You give it a question. It writes a fact-checked script, voices it, and animates every frame in code: cartoon props, camera moves, captions and sound effects. The reel here was made that way. <a href="#episodes">See every episode ↓</a></p>
-      <p><a href="https://github.com/HMalepe/ZACHDFILMSHOLI">View the source on GitHub →</a></p>
+      <p><a href="https://github.com/HMalepe/ZACHDFILMSHOLI">View the source on GitHub →</a> · <a href="/reels/dinosaurs/dinosaurs_novoice.mp4" download>Download this reel without voiceover ↓</a></p>
     </div>
     <div class="phone">
       <video src="/reels/dinosaurs/dinosaurs_share.mp4" poster="/reels/dinosaurs/poster.jpg" controls playsinline preload="metadata"></video>
@@ -85,7 +87,8 @@
       const d = document.createElement('div'); d.className = 'ep';
       d.innerHTML = `<video src="${e.video}" poster="${e.poster}" controls playsinline preload="none"></video>
         <div class="body"><div class="series">${e.series}</div><b>${e.title}</b><div class="hook">“${e.hook}”</div>
-        <div class="meta"><span>${e.seconds} s · style ${e.styles}</span><a href="${e.notes}">script →</a></div></div>`;
+        <div class="meta"><span>${e.seconds} s · style ${e.styles}</span><a href="${e.notes}">script →</a></div>
+        ${e.novoice ? `<a class="dl" href="${e.novoice}" download>Download without voiceover</a>` : ''}</div>`;
       d.querySelector('video').addEventListener('play', ev => box.querySelectorAll('video').forEach(v => v !== ev.target && v.pause()));
       return d;
     }

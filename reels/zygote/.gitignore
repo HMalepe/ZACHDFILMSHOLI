@@ -13,3 +13,4 @@ web/warp.js
 web/words.js
 web/fonts/
 inserts/*.mp4
+.novoice-build/

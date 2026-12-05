@@ -7,6 +7,7 @@
     "seconds": 73,
     "styles": "1 stick figure, at night",
     "video": "/reels/dyatlov/dyatlov_share.mp4",
+    "novoice": "/reels/dyatlov/dyatlov_novoice.mp4",
     "poster": "/reels/dyatlov/poster.jpg",
     "notes": "https://github.com/HMalepe/ZACHDFILMSHOLI/blob/main/reels/dyatlov/README.md"
   },
@@ -18,6 +19,7 @@
     "seconds": 46,
     "styles": "1 stick figure, with prompts for 58 and 85",
     "video": "/reels/zygote/zygote_share.mp4",
+    "novoice": "/reels/zygote/zygote_novoice.mp4",
     "poster": "/reels/zygote/poster.jpg",
     "notes": "https://github.com/HMalepe/ZACHDFILMSHOLI/blob/main/reels/zygote/plan.md"
   },
@@ -29,6 +31,7 @@
     "seconds": 46,
     "styles": "1 stick figure",
     "video": "/reels/dinosaurs/dinosaurs_share.mp4",
+    "novoice": "/reels/dinosaurs/dinosaurs_novoice.mp4",
     "poster": "/reels/dinosaurs/poster.jpg",
     "notes": "https://github.com/HMalepe/ZACHDFILMSHOLI/blob/main/reels/dinosaurs/README.md"
   }

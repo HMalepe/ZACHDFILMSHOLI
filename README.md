@@ -40,6 +40,8 @@ Unix-style Python venv, so they do not run in plain PowerShell. On Linux and WSL
 `export npm_config_onnxruntime_node_install_cuda=skip` before `install.sh`. Otherwise the renderer's install tries to download
 CUDA, fails without saying why, and every quick skill then stops at "render failed". The landing page lists the full Windows and Linux steps.
 
+**Voice it in CapCut instead.** Every reel on the site has a "Download without voiceover" button: the picture plus music and sound effects, with no voice and no captions. To make one for your own reel, run `bash plugins/zachdfilms/skills/zachdfilms/tools/novoice.sh reels/<name>` (add `WIDTH=720` for a smaller file). The picture keeps the pace the shots were timed to.
+
 **Narrate it yourself.** Open `/voice` (or `plugins/zachdfilms/skills/zachdfilms/tools/voice-practice.html`). It plays the AI
 reading of each script line, beeps, and records you. Retake lines until you like them, then export one `voice.wav`. Use it with
 `voice=own`. Your mic works on the deployed site (https) or on localhost.

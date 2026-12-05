@@ -14,3 +14,4 @@ web/words.js
 web/fonts/
 inserts/*.mp4
 dyatlov_post.mp4
+.novoice-build/

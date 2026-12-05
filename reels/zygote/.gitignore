@@ -1,0 +1,15 @@
+# build outputs and engine copies (make.sh recreates them)
+audio/
+seg/
+stills/
+silent.mp4
+zygote.mp4
+zygote_final.mp4
+web/chars.js
+web/env.js
+web/lib.js
+web/main.js
+web/warp.js
+web/words.js
+web/fonts/
+inserts/*.mp4

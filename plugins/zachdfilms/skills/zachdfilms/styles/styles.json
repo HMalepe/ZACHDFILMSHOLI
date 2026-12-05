@@ -116,7 +116,7 @@
   "suits": "real estate, food, travel, luxury, any real-world business",
   "look": "photoreal cinematic footage, natural colour, documentary feel",
   "thumb": "thumbs/012.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "photoreal cinematic footage, natural colour, documentary feel. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -186,7 +186,7 @@
   "suits": "products, tech, automotive",
   "look": "polished 3D CGI render, studio lighting, smooth camera move",
   "thumb": "thumbs/019.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "polished 3D CGI render, studio lighting, smooth camera move. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -196,7 +196,7 @@
   "suits": "architecture, luxury goods, automotive",
   "look": "photorealistic 3D render, physically based materials, cinematic depth of field",
   "thumb": "thumbs/020.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "photorealistic 3D render, physically based materials, cinematic depth of field. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -206,7 +206,7 @@
   "suits": "apps, games, consumer brands",
   "look": "stylised 3D, soft rounded shapes, saturated colours, Pixar-like lighting",
   "thumb": "thumbs/021.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "stylised 3D, soft rounded shapes, saturated colours, Pixar-like lighting. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -226,7 +226,7 @@
   "suits": "handmade goods, toys, boutiques",
   "look": "stop-motion puppets and objects, tactile materials, slight frame jitter",
   "thumb": "thumbs/023.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "stop-motion puppets and objects, tactile materials, slight frame jitter. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -236,7 +236,7 @@
   "suits": "kids, gaming, toy shops, fun explainers",
   "look": "toy-brick stop motion, plastic minifigure-style characters, studded bricks (no brand logos)",
   "thumb": "thumbs/024.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "toy-brick stop motion, plastic minifigure-style characters, studded bricks (no brand logos). Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -246,7 +246,7 @@
   "suits": "music, fashion, events, gyms",
   "look": "pixilation, real people moving in stop-motion jumps, sliding without walking",
   "thumb": "thumbs/025.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "pixilation, real people moving in stop-motion jumps, sliding without walking. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -256,7 +256,7 @@
   "suits": "wellness, spirituality, memorials, art",
   "look": "sand animation on a backlit glass table, images morphing in sand",
   "thumb": "thumbs/026.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "sand animation on a backlit glass table, images morphing in sand. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -266,7 +266,7 @@
   "suits": "art, experimental, galleries",
   "look": "pinscreen animation, images formed by thousands of pin shadows, soft monochrome",
   "thumb": "thumbs/027.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "pinscreen animation, images formed by thousands of pin shadows, soft monochrome. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -276,7 +276,7 @@
   "suits": "art, luxury, poetic brands",
   "look": "paint-on-glass animation, wet oil paint smearing frame to frame, backlit",
   "thumb": "thumbs/028.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "paint-on-glass animation, wet oil paint smearing frame to frame, backlit. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -286,7 +286,7 @@
   "suits": "galleries, wine, high-end restaurants",
   "look": "oil-on-glass animation, rich painted strokes, flowing transitions",
   "thumb": "thumbs/029.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "oil-on-glass animation, rich painted strokes, flowing transitions. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -296,7 +296,7 @@
   "suits": "stationery, education, nostalgic brands",
   "look": "flipbook animation, pencil drawings on paper pages flipping",
   "thumb": "thumbs/030.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "flipbook animation, pencil drawings on paper pages flipping. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -306,7 +306,7 @@
   "suits": "storytelling, theatre, culture",
   "look": "silhouette shadow puppets against a glowing coloured backdrop",
   "thumb": "thumbs/031.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "silhouette shadow puppets against a glowing coloured backdrop. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -326,7 +326,7 @@
   "suits": "consulting, training, B2B, education",
   "look": "whiteboard animation, a hand drawing black marker sketches on white",
   "thumb": "thumbs/033.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "whiteboard animation, a hand drawing black marker sketches on white. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -336,7 +336,7 @@
   "suits": "finance, data, reports, NGOs",
   "look": "animated infographic, icons, charts and numbers building on a clean grid",
   "thumb": "thumbs/034.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "animated infographic, icons, charts and numbers building on a clean grid. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -346,7 +346,7 @@
   "suits": "SaaS, apps, services, startups",
   "look": "flat explainer style, friendly characters, icons popping in, brand colours",
   "thumb": "thumbs/035.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "flat explainer style, friendly characters, icons popping in, brand colours. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -356,7 +356,7 @@
   "suits": "agencies, tech, events, ads",
   "look": "slick motion graphics, shapes and type animating in sync, bold colour blocks",
   "thumb": "thumbs/036.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "slick motion graphics, shapes and type animating in sync, bold colour blocks. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -366,7 +366,7 @@
   "suits": "quotes, podcasts, announcements, coaching",
   "look": "kinetic typography, big bold words animating to the voiceover",
   "thumb": "thumbs/037.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "kinetic typography, big bold words animating to the voiceover. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -376,7 +376,7 @@
   "suits": "travel, history, documentaries",
   "look": "2.5D parallax, layered 2D artwork with depth as the camera drifts",
   "thumb": "thumbs/038.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "2.5D parallax, layered 2D artwork with depth as the camera drifts. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -386,7 +386,7 @@
   "suits": "games, anime fans, energetic brands",
   "look": "cel-shaded 3D, toon shading with hard shadow bands and ink outlines",
   "thumb": "thumbs/039.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "cel-shaded 3D, toon shading with hard shadow bands and ink outlines. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -396,7 +396,7 @@
   "suits": "music videos, fashion, sport",
   "look": "rotoscoped animation, traced live-action motion with drawn lines",
   "thumb": "thumbs/040.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "rotoscoped animation, traced live-action motion with drawn lines. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -406,7 +406,7 @@
   "suits": "youth brands, gaming, food, music",
   "look": "anime style, expressive eyes, dynamic speed lines, cel shading",
   "thumb": "thumbs/041.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "anime style, expressive eyes, dynamic speed lines, cel shading. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -416,7 +416,7 @@
   "suits": "cute brands, cafés, kids, merch",
   "look": "chibi characters, big heads, tiny bodies, pastel kawaii colours",
   "thumb": "thumbs/042.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "chibi characters, big heads, tiny bodies, pastel kawaii colours. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -426,7 +426,7 @@
   "suits": "comedy, retro TV, budget explainers",
   "look": "limited animation, few moving parts, held poses, mouth flaps",
   "thumb": "thumbs/043.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "limited animation, few moving parts, held poses, mouth flaps. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -436,7 +436,7 @@
   "suits": "premium storytelling, film",
   "look": "full animation, every part moving smoothly, theatrical quality",
   "thumb": "thumbs/044.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "full animation, every part moving smoothly, theatrical quality. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -446,7 +446,7 @@
   "suits": "barbershops, vintage bars, retro brands",
   "look": "1930s rubber-hose cartoon, black and white, bouncy noodle limbs, film grain",
   "thumb": "thumbs/045.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "1930s rubber-hose cartoon, black and white, bouncy noodle limbs, film grain. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -456,7 +456,7 @@
   "suits": "design studios, furniture, cocktail bars",
   "look": "mid-century modern flat animation, angular shapes, limited palette, textured fills",
   "thumb": "thumbs/046.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "mid-century modern flat animation, angular shapes, limited palette, textured fills. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -466,7 +466,7 @@
   "suits": "kids, comedy, social apps",
   "look": "modern TV cartoon, bean-shaped mouths, thin uniform lines, bright flats",
   "thumb": "thumbs/047.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "modern TV cartoon, bean-shaped mouths, thin uniform lines, bright flats. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -476,7 +476,7 @@
   "suits": "street food, sneakers, youth brands",
   "look": "thick bold outlines, punchy flat colours, sticker-like characters",
   "thumb": "thumbs/048.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "thick bold outlines, punchy flat colours, sticker-like characters. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -486,7 +486,7 @@
   "suits": "tech, wellness, corporate",
   "look": "lineless flat vector, soft gradients, no outlines, modern corporate illustration",
   "thumb": "thumbs/049.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "lineless flat vector, soft gradients, no outlines, modern corporate illustration. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -496,7 +496,7 @@
   "suits": "wedding, florists, art, wellness",
   "look": "watercolour painterly animation, bleeding pigment, paper texture",
   "thumb": "thumbs/050.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "watercolour painterly animation, bleeding pigment, paper texture. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -506,7 +506,7 @@
   "suits": "architecture, design, behind the scenes",
   "look": "pencil-test animation, rough graphite sketches with construction lines",
   "thumb": "thumbs/051.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "pencil-test animation, rough graphite sketches with construction lines. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -516,7 +516,7 @@
   "suits": "schools, cafés, menus, tutoring",
   "look": "chalk drawings animating on a dark green chalkboard",
   "thumb": "thumbs/052.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "chalk drawings animating on a dark green chalkboard. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -526,7 +526,7 @@
   "suits": "art, gritty storytelling, documentaries",
   "look": "charcoal animation, smudged black charcoal on paper, erased traces",
   "thumb": "thumbs/053.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "charcoal animation, smudged black charcoal on paper, erased traces. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -536,7 +536,7 @@
   "suits": "fashion, magazines, creative agencies",
   "look": "mixed-media collage, cut photos, paint, paper and type layered",
   "thumb": "thumbs/054.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "mixed-media collage, cut photos, paint, paper and type layered. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -546,7 +546,7 @@
   "suits": "restaurants, retail, influencers",
   "look": "real footage with hand-drawn animated doodles and characters on top",
   "thumb": "thumbs/055.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "real footage with hand-drawn animated doodles and characters on top. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -556,7 +556,7 @@
   "suits": "gaming, esports, tech",
   "look": "real-time game-engine cinematic, video-game characters and environments",
   "thumb": "thumbs/056.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "real-time game-engine cinematic, video-game characters and environments. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -566,7 +566,7 @@
   "suits": "sport, fitness, dance",
   "look": "3D character driven by realistic motion-capture movement",
   "thumb": "thumbs/057.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "3D character driven by realistic motion-capture movement. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -576,7 +576,7 @@
   "suits": "film, drama, premium storytelling",
   "look": "realistic 3D character with captured facial performance",
   "thumb": "thumbs/058.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "realistic 3D character with captured facial performance. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -596,7 +596,7 @@
   "suits": "gaming, tech, retro brands",
   "look": "pixel art animation, crisp low-res sprites, limited palette",
   "thumb": "thumbs/060.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "pixel art animation, crisp low-res sprites, limited palette. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -606,7 +606,7 @@
   "suits": "gaming, arcades, nostalgic brands",
   "look": "8-bit and 16-bit video-game look, chiptune vibe, scanlines",
   "thumb": "thumbs/061.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "8-bit and 16-bit video-game look, chiptune vibe, scanlines. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -616,7 +616,7 @@
   "suits": "SaaS, logistics, cities, offices",
   "look": "isometric 3D illustration, tidy tiny world at 30-degree angles",
   "thumb": "thumbs/062.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "isometric 3D illustration, tidy tiny world at 30-degree angles. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -646,7 +646,7 @@
   "suits": "education, kids, casual brands",
   "look": "doodle animation, playful hand-drawn marker doodles appearing",
   "thumb": "thumbs/065.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "doodle animation, playful hand-drawn marker doodles appearing. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -656,7 +656,7 @@
   "suits": "weddings, family, travel, memories",
   "look": "scrapbook style, photos, tape, stickers and handwriting",
   "thumb": "thumbs/066.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "scrapbook style, photos, tape, stickers and handwriting. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -666,7 +666,7 @@
   "suits": "stationery, Japanese restaurants, eco",
   "look": "origami animation, paper folding itself into shapes",
   "thumb": "thumbs/067.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "origami animation, paper folding itself into shapes. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -676,7 +676,7 @@
   "suits": "baby, knitwear, cosy cafés",
   "look": "needle-felted wool characters, fuzzy fibres, warm light",
   "thumb": "thumbs/068.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "needle-felted wool characters, fuzzy fibres, warm light. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -686,7 +686,7 @@
   "suits": "crafts, kids, handmade goods",
   "look": "crochet and yarn stop motion, stitched textures",
   "thumb": "thumbs/069.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "crochet and yarn stop motion, stitched textures. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -696,7 +696,7 @@
   "suits": "breweries, bookshops, artisan brands",
   "look": "woodblock linocut print animation, carved texture, two-colour ink",
   "thumb": "thumbs/070.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "woodblock linocut print animation, carved texture, two-colour ink. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -706,7 +706,7 @@
   "suits": "banks, law firms, whisky, heritage",
   "look": "engraving style, fine cross-hatched lines like a banknote",
   "thumb": "thumbs/071.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "engraving style, fine cross-hatched lines like a banknote. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -716,7 +716,7 @@
   "suits": "museums, toy shops, experimental",
   "look": "spinning zoetrope disc, looping figures, Victorian optical toy",
   "thumb": "thumbs/072.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "spinning zoetrope disc, looping figures, Victorian optical toy. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -726,7 +726,7 @@
   "suits": "art, music, fashion",
   "look": "abstract experimental animation, shapes and colour fields evolving",
   "thumb": "thumbs/073.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "abstract experimental animation, shapes and colour fields evolving. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -736,7 +736,7 @@
   "suits": "DJs, music venues, audio brands",
   "look": "visual music, abstract forms pulsing to sound",
   "thumb": "thumbs/074.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "visual music, abstract forms pulsing to sound. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -746,7 +746,7 @@
   "suits": "real estate tours, tourism, events",
   "look": "360-degree immersive scene, wide equirectangular feel",
   "thumb": "thumbs/075.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "360-degree immersive scene, wide equirectangular feel. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -756,7 +756,7 @@
   "suits": "retail, product try-on, apps",
   "look": "animated objects placed into a real phone-camera view",
   "thumb": "thumbs/076.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "animated objects placed into a real phone-camera view. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -766,7 +766,7 @@
   "suits": "art, tech, trend content",
   "look": "neural style transfer, real footage repainted in a painterly style",
   "thumb": "thumbs/077.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "neural style transfer, real footage repainted in a painterly style. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -776,7 +776,7 @@
   "suits": "music, tech, streetwear",
   "look": "glitch and datamosh, pixel smears, RGB split, broken frames",
   "thumb": "thumbs/078.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "glitch and datamosh, pixel smears, RGB split, broken frames. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -786,7 +786,7 @@
   "suits": "developers, hacker culture, tech",
   "look": "ASCII art animation, images made of green text characters on black",
   "thumb": "thumbs/079.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "ASCII art animation, images made of green text characters on black. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -796,7 +796,7 @@
   "suits": "apps, SaaS, product launches",
   "look": "smooth app UI animations, buttons and cards transitioning",
   "thumb": "thumbs/080.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "smooth app UI animations, buttons and cards transitioning. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -806,7 +806,7 @@
   "suits": "any business intro or outro",
   "look": "short logo reveal sting, shapes assembling into a mark",
   "thumb": "thumbs/081.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "short logo reveal sting, shapes assembling into a mark. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -816,7 +816,7 @@
   "suits": "podcasts, series, events",
   "look": "cinematic title sequence, bold type and graphic reveals",
   "thumb": "thumbs/082.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "cinematic title sequence, bold type and graphic reveals. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -826,7 +826,7 @@
   "suits": "tech, security, gaming, cars",
   "look": "sci-fi HUD interface, glowing lines, data readouts, targeting rings",
   "thumb": "thumbs/083.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "sci-fi HUD interface, glowing lines, data readouts, targeting rings. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -836,7 +836,7 @@
   "suits": "real estate, architects, developers",
   "look": "architectural visualisation, photoreal interiors and exteriors, slow dolly",
   "thumb": "thumbs/084.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "architectural visualisation, photoreal interiors and exteriors, slow dolly. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -846,7 +846,7 @@
   "suits": "clinics, pharma, health, labs",
   "look": "medical 3D visualisation, cells and organs in clean scientific light",
   "thumb": "thumbs/085.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "medical 3D visualisation, cells and organs in clean scientific light. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -856,7 +856,7 @@
   "suits": "games, apps, mascots",
   "look": "rigged 2D or 3D mascot moving on a bone skeleton",
   "thumb": "thumbs/086.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "rigged 2D or 3D mascot moving on a bone skeleton. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -866,7 +866,7 @@
   "suits": "transformations, beauty, renovation, fitness",
   "look": "one shape continuously morphing into the next",
   "thumb": "thumbs/087.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "one shape continuously morphing into the next. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -876,7 +876,7 @@
   "suits": "experimental, art",
   "look": "strata-cut, images revealed by slicing a block of layered clay",
   "thumb": "thumbs/088.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "strata-cut, images revealed by slicing a block of layered clay. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -886,7 +886,7 @@
   "suits": "construction, food prep, cities, renovations",
   "look": "time-lapse and hyperlapse, hours compressed into seconds",
   "thumb": "thumbs/089.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "time-lapse and hyperlapse, hours compressed into seconds. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -896,7 +896,7 @@
   "suits": "events, photography, nightlife",
   "look": "light painting, glowing trails drawn in the dark",
   "thumb": "thumbs/090.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "light painting, glowing trails drawn in the dark. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -906,7 +906,7 @@
   "suits": "events, venues, launches",
   "look": "animation projected onto buildings and objects, matching their shape",
   "thumb": "thumbs/091.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "animation projected onto buildings and objects, matching their shape. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -916,7 +916,7 @@
   "suits": "launches, retail, big brands",
   "look": "anamorphic 3D billboard illusion, objects bursting out of a screen",
   "thumb": "thumbs/092.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "anamorphic 3D billboard illusion, objects bursting out of a screen. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -926,7 +926,7 @@
   "suits": "cinema, entertainment",
   "look": "stereoscopic 3D depth, objects popping toward the viewer",
   "thumb": "thumbs/093.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "stereoscopic 3D depth, objects popping toward the viewer. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -936,7 +936,7 @@
   "suits": "influencers, news, education",
   "look": "person composited over a new background from green screen",
   "thumb": "thumbs/094.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "person composited over a new background from green screen. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -946,7 +946,7 @@
   "suits": "crafts, kids, festivals",
   "look": "papier-mache stop-motion puppets, newspaper texture",
   "thumb": "thumbs/095.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "papier-mache stop-motion puppets, newspaper texture. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -956,7 +956,7 @@
   "suits": "toy shops, collectibles, comedy",
   "look": "action-figure stop motion on a tabletop set",
   "thumb": "thumbs/096.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "action-figure stop motion on a tabletop set. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -966,7 +966,7 @@
   "suits": "restaurants, cafés, bakeries, food delivery",
   "look": "food stop motion, ingredients moving themselves on a table, top-down",
   "thumb": "thumbs/097.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "food stop motion, ingredients moving themselves on a table, top-down. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -976,7 +976,7 @@
   "suits": "recycling, eco brands, hardware stores",
   "look": "stop motion with everyday found objects and scrap",
   "thumb": "thumbs/098.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "stop motion with everyday found objects and scrap. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -986,7 +986,7 @@
   "suits": "kids, music, karaoke",
   "look": "sing-along lyrics with a bouncing ball over the words",
   "thumb": "thumbs/099.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "sing-along lyrics with a bouncing ball over the words. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -996,7 +996,7 @@
   "suits": "gaming, entertainment, storytelling",
   "look": "motion comic, comic panels with parallax and speech bubbles",
   "thumb": "thumbs/100.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "motion comic, comic panels with parallax and speech bubbles. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1006,7 +1006,7 @@
   "suits": "youth brands, apps, stories",
   "look": "vertical webtoon panels scrolling, manga inking",
   "thumb": "thumbs/101.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "vertical webtoon panels scrolling, manga inking. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1016,7 +1016,7 @@
   "suits": "kids, bookshops, holidays",
   "look": "pop-up book pages opening with paper layers standing up",
   "thumb": "thumbs/102.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "pop-up book pages opening with paper layers standing up. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1026,7 +1026,7 @@
   "suits": "museums, gifts, boutique hotels",
   "look": "shadow-box diorama, layered miniature scene lit from within",
   "thumb": "thumbs/103.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "shadow-box diorama, layered miniature scene lit from within. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1036,7 +1036,7 @@
   "suits": "bars, nightlife, gaming, tech",
   "look": "neon glow cyberpunk, wet streets, magenta and cyan lights",
   "thumb": "thumbs/104.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "neon glow cyberpunk, wet streets, magenta and cyan lights. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1046,7 +1046,7 @@
   "suits": "music, retro fashion, gaming",
   "look": "synthwave, sunset grid, chrome text, purple and pink haze",
   "thumb": "thumbs/105.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "synthwave, sunset grid, chrome text, purple and pink haze. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1056,7 +1056,7 @@
   "suits": "cars, tech, design-led brands",
   "look": "retro-futurism, 1960s vision of the future, chrome and rounded shapes",
   "thumb": "thumbs/106.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "retro-futurism, 1960s vision of the future, chrome and rounded shapes. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1066,7 +1066,7 @@
   "suits": "watches, bars, craft goods",
   "look": "steampunk, brass gears, steam, Victorian machinery",
   "thumb": "thumbs/107.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "steampunk, brass gears, steam, Victorian machinery. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1076,7 +1076,7 @@
   "suits": "law, detective stories, whisky, luxury",
   "look": "film noir, hard black and white light, venetian-blind shadows",
   "thumb": "thumbs/108.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "film noir, hard black and white light, venetian-blind shadows. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1086,7 +1086,7 @@
   "suits": "design studios, architecture, galleries",
   "look": "Bauhaus geometric animation, primary colours, circles, squares, triangles",
   "thumb": "thumbs/109.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "Bauhaus geometric animation, primary colours, circles, squares, triangles. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1096,7 +1096,7 @@
   "suits": "music, festivals, art",
   "look": "surreal psychedelic visuals, melting forms, saturated swirling colour",
   "thumb": "thumbs/110.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "surreal psychedelic visuals, melting forms, saturated swirling colour. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1106,7 +1106,7 @@
   "suits": "dessert shops, beauty, cute merch",
   "look": "kawaii pastel style, smiling objects, soft pinks and mints",
   "thumb": "thumbs/111.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "kawaii pastel style, smiling objects, soft pinks and mints. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  },
  {
@@ -1116,7 +1116,7 @@
   "suits": "Halloween, bookshops, alternative fashion",
   "look": "gothic whimsical style, spindly characters, stripes, moonlit blues",
   "thumb": "thumbs/112.jpg",
-  "preview": "drawn",
+  "preview": "generated",
   "prompt": "gothic whimsical style, spindly characters, stripes, moonlit blues. Vertical 9:16, about 4 seconds, one clear action, no text, no logos."
  }
 ]

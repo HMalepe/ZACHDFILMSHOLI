@@ -28,6 +28,7 @@ Accepted keys:
 - `for=`: a business or audience, e.g. `for="coffee shop"`
 - `auto=yes`: autopilot, see below
 - `length=` (seconds), `voice=` and `tone=`
+- `voice=own`: the user reads the script in their own voice instead of the AI voice, see "Own voice" below
 
 Anything missing gets a sensible default from the brief sheet. Do not ask for what you can pick yourself; ask only when the
 topic itself is unclear.
@@ -102,6 +103,18 @@ Rules:
 - Structure: "what if" hook, the common belief, a turn on "But", examples that build, one shot that shows the mechanism, and a payoff that answers the hook.
 - Check every claim against real sources and list them. Hedge theories ("scientists think", "probably"). Never state speculation as fact and never invent citations.
 - Captions are lowercase, 1 to 2 words. No em dashes on screen.
+
+## Own voice (`voice=own`)
+When the user wants to narrate the reel themselves, send them to the practice page (`/voice` on the site, or
+`tools/voice-practice.html` opened in a browser). Load `reels/<name>/script.json`; for each line the page plays an AI
+guide, beeps, and records the user's take. They can retake any line and export `voice.wav` (one file, 44.1 kHz mono) or a
+zip with `voice-timing.json` and one WAV per line.
+- Do not render until they hand back `voice.wav`. Then use it in place of the generated voice and run the engine's word
+  alignment on it so `words.json` matches their timing.
+- Not verified: whether the engine takes an external audio file in place of its own voice step. Check its skill before
+  promising this. If it does not, keep the AI voice for the render and use their takes as the reference read.
+- The guide voice is the browser's built-in one. For a better guide, generate one audio file per line from the script and
+  load them in the page's settings.
 
 ## 4. Shot sheet (fill `templates/shot-sheet.md`)
 Give every line of the script one row: time, style, what is on screen, camera, caption and sound. Mark each insert with its

@@ -1,5 +1,14 @@
 {
   "redirects": [
-    { "source": "/styles", "destination": "/plugins/zachdfilms/skills/zachdfilms/styles/gallery.html", "permanent": false }
+    {
+      "source": "/styles",
+      "destination": "/plugins/zachdfilms/skills/zachdfilms/styles/gallery.html",
+      "permanent": false
+    },
+    {
+      "source": "/voice",
+      "destination": "/plugins/zachdfilms/skills/zachdfilms/tools/voice-practice.html",
+      "permanent": false
+    }
   ]
 }

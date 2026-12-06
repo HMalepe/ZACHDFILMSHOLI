@@ -1,0 +1,314 @@
+[
+  {
+    "id": "cinematic-3d",
+    "number": "01",
+    "name": "Cinematic 3D Explainer",
+    "slug": "cinematic-3d",
+    "category": "Cinematic",
+    "description": "Dimensional environments, detailed materials, atmospheric lighting and deliberate camera movement.",
+    "bestFor": [
+      "Science",
+      "Space",
+      "Nature",
+      "Technology",
+      "Anatomy"
+    ],
+    "caption": "What if you could travel inside the subject and witness the extraordinary systems at work?",
+    "creativeDirection": "A cinematic educational documentary treatment. Reveal the concept through purposeful camera movement and visual discovery.",
+    "visualRequirements": [
+      "Consistent 3D style",
+      "Accurate subject representation",
+      "Controlled lighting",
+      "Cinematic camera movement"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "parallax-2-5d",
+    "number": "02",
+    "name": "Premium 2.5D Parallax Illustration",
+    "slug": "parallax-2-5d",
+    "category": "Illustrated",
+    "description": "Layered illustrated environments with foreground, middle-ground and background depth.",
+    "bestFor": [
+      "History",
+      "Geography",
+      "Biology",
+      "Social sciences"
+    ],
+    "caption": "History is a story of people, decisions and events that changed the world.",
+    "creativeDirection": "Illustrated editorial worlds brought to life through parallax camera movement and selective animation.",
+    "visualRequirements": [
+      "Layered artwork",
+      "Consistent illustration style",
+      "Depth separation",
+      "Controlled camera moves"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "editorial-mixed-media",
+    "number": "03",
+    "name": "Editorial Mixed-Media Animation",
+    "slug": "editorial-mixed-media",
+    "category": "Editorial",
+    "description": "Photography, archival imagery, illustration, textures and typography combined into a visual essay.",
+    "bestFor": [
+      "Psychology",
+      "Philosophy",
+      "Economics",
+      "History",
+      "Culture"
+    ],
+    "caption": "The world changes through thousands of small decisions, ideas and human actions.",
+    "creativeDirection": "Independent documentary meets sophisticated editorial magazine design.",
+    "visualRequirements": [
+      "Curated imagery",
+      "Coherent collage language",
+      "Typography system",
+      "Purposeful transitions"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "isometric-worlds",
+    "number": "04",
+    "name": "Isometric World-Building",
+    "slug": "isometric-worlds",
+    "category": "Illustrated",
+    "description": "Miniature interconnected worlds that make complex systems visible.",
+    "bestFor": [
+      "Cities",
+      "Healthcare systems",
+      "Economics",
+      "Supply chains",
+      "Ecosystems"
+    ],
+    "caption": "A city is a living network of interconnected systems working together.",
+    "creativeDirection": "Explore one coherent miniature world and reveal how its components relate.",
+    "visualRequirements": [
+      "Consistent isometric angle",
+      "Consistent scale",
+      "Detailed environment",
+      "Clear system relationships"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "scientific-visualisation",
+    "number": "05",
+    "name": "Scientific Visualisation and Molecular Animation",
+    "slug": "scientific-visualisation",
+    "category": "Scientific",
+    "description": "Accurate visual models of microscopic, anatomical and otherwise invisible processes.",
+    "bestFor": [
+      "Medicine",
+      "Biology",
+      "Chemistry",
+      "Neuroscience",
+      "Genetics"
+    ],
+    "caption": "You cannot see most of the processes happening inside your body, but their effects are extraordinary.",
+    "creativeDirection": "Make invisible science visible while maintaining scientific accuracy.",
+    "visualRequirements": [
+      "Verified references",
+      "Accurate structures",
+      "Clear labels",
+      "No invented mechanisms"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "whiteboard-line-art",
+    "number": "06",
+    "name": "Handcrafted Whiteboard and Line-Art",
+    "slug": "whiteboard-line-art",
+    "category": "Educational",
+    "description": "A hand and marker progressively draw diagrams, annotations and visual explanations.",
+    "bestFor": [
+      "Learning concepts",
+      "Finance",
+      "Psychology",
+      "Mathematics",
+      "Tutorials"
+    ],
+    "caption": "Sometimes complicated ideas become easier when we strip them back to their simplest form.",
+    "creativeDirection": "A polished teacher-led visual lesson with a consistent hand, marker, camera and drawing surface.",
+    "visualRequirements": [
+      "Believable hand and marker",
+      "Progressive drawing",
+      "Consistent camera",
+      "Legible post-produced labels"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "character-2d",
+    "number": "07",
+    "name": "Character-Led 2D Storytelling",
+    "slug": "character-2d",
+    "category": "Character",
+    "description": "Original expressive characters explain ideas through relatable situations and interactions.",
+    "bestFor": [
+      "Psychology",
+      "Relationships",
+      "Social issues",
+      "History",
+      "Everyday science"
+    ],
+    "caption": "Imagine discovering that everything you thought you knew about memory was wrong.",
+    "creativeDirection": "Create a recognisable character system that serves the learning objective.",
+    "visualRequirements": [
+      "Character sheets",
+      "Consistent proportions",
+      "Expression references",
+      "Scene continuity"
+    ],
+    "poster": "/reels/power-zero/poster.jpg",
+    "demoVideo": "/reels/power-zero/power-zero_share.mp4",
+    "status": "approved",
+    "demoNote": "Why is 2⁰ = 1? (published episode, code-animated)"
+  },
+  {
+    "id": "kinetic-typography",
+    "number": "08",
+    "name": "Kinetic Typography and Graphic Storytelling",
+    "slug": "kinetic-typography",
+    "category": "Graphic",
+    "description": "Expressive typography, moving numbers and graphic compositions choreographed to narration.",
+    "bestFor": [
+      "Economics",
+      "History",
+      "Philosophy",
+      "Statistics",
+      "Short explainers"
+    ],
+    "caption": "One number can change the way you understand the entire world.",
+    "creativeDirection": "Typography becomes the visual narrator. Maintain readability and rhythm.",
+    "visualRequirements": [
+      "Typography hierarchy",
+      "Accurate copy",
+      "Readable timing",
+      "Purposeful graphic motion"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "documentary-motion",
+    "number": "09",
+    "name": "Cinematic Documentary Motion Design",
+    "slug": "documentary-motion",
+    "category": "Documentary",
+    "description": "Documentary imagery, archival materials, maps, timelines and restrained motion graphics.",
+    "bestFor": [
+      "World history",
+      "Biographies",
+      "Discoveries",
+      "Environment",
+      "Historical events"
+    ],
+    "caption": "Every major turning point began when the future was still uncertain.",
+    "creativeDirection": "A premium documentary treatment grounded in evidence and context.",
+    "visualRequirements": [
+      "Rights-cleared imagery",
+      "Source tracking",
+      "Accurate maps",
+      "Documentary pacing"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "data-infographics",
+    "number": "10",
+    "name": "Futuristic Data and Infographic Motion",
+    "slug": "data-infographics",
+    "category": "Data",
+    "description": "Charts, statistics, diagrams and comparisons animated to reveal meaningful insights.",
+    "bestFor": [
+      "Economics",
+      "Climate",
+      "Demographics",
+      "Public health",
+      "Science"
+    ],
+    "caption": "Numbers tell stories. The insight comes from understanding what they mean.",
+    "creativeDirection": "Every chart has a point. Use data motion to clarify, not decorate.",
+    "visualRequirements": [
+      "Verified data",
+      "Units and dates",
+      "Readable charts",
+      "Transparent sources"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "paper-craft-stop-motion",
+    "number": "11",
+    "name": "Tactile Paper-Craft and Stop-Motion",
+    "slug": "paper-craft-stop-motion",
+    "category": "Handcrafted",
+    "description": "Handmade-looking paper sculptures, miniature objects, tactile textures and stop-motion movement.",
+    "bestFor": [
+      "Children's education",
+      "Environment",
+      "History",
+      "Human behaviour",
+      "Social education"
+    ],
+    "caption": "Big ideas do not always need complicated explanations. Sometimes they need imagination.",
+    "creativeDirection": "A carefully art-directed miniature world with tactile materials and physical shadows.",
+    "visualRequirements": [
+      "Consistent materials",
+      "Physical shadows",
+      "Miniature scale",
+      "Intentional stop-motion timing"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  },
+  {
+    "id": "interface-explainers",
+    "number": "12",
+    "name": "Premium Interface and Product Explainers",
+    "slug": "interface-explainers",
+    "category": "Technology",
+    "description": "Accurate interface demonstrations, cursor interactions, callouts and polished product journeys.",
+    "bestFor": [
+      "Digital literacy",
+      "Technology",
+      "Online safety",
+      "Educational platforms",
+      "Software tutorials"
+    ],
+    "caption": "Technology is changing how we learn. Here is how the next generation of digital education works.",
+    "creativeDirection": "Show the real interface and explain each interaction clearly.",
+    "visualRequirements": [
+      "Accurate UI",
+      "Readable labels",
+      "Believable interactions",
+      "Responsive framing"
+    ],
+    "poster": null,
+    "demoVideo": null,
+    "status": "placeholder"
+  }
+]

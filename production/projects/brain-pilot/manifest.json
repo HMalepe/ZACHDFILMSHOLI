@@ -1,0 +1,44 @@
+{
+  "projectId": "brain-pilot",
+  "title": "How the Human Brain Works",
+  "styleId": "whiteboard-line-art",
+  "status": "reference",
+  "creditsSpent": 34,
+  "assets": [
+    {
+      "assetId": "brain-pilot-whiteboard-scene-01-reference-v01",
+      "sceneId": "scene-01",
+      "type": "reference-image",
+      "file": "production/projects/brain-pilot/generated/images/brain-pilot-whiteboard-scene-01-reference-v01.png",
+      "status": "pending_approval",
+      "source": "openart",
+      "model": "byte-plus-seedream-5-5",
+      "mode": "text2image",
+      "settings": { "resolution": "1K", "aspectRatio": "16:9", "imageCount": 1 },
+      "prompt": "Top-down overhead photograph of a clean matte white whiteboard filling the whole frame, evenly lit with soft diffuse studio light and no glare or reflections. A realistic adult human right hand enters from the lower right corner, holding a black chisel-tip dry-erase marker with its tip just touching the board near the centre, about to start drawing. Natural relaxed grip, five correctly formed fingers, short clean nails, plain dark navy sleeve cuff at the wrist, no jewellery. The board is completely blank: no text, no drawings, no logos. Calm minimal composition with generous negative space, photorealistic, sharp focus on the marker tip, subtle natural shadow of the hand on the board, educational explainer video still.",
+      "jobId": "m7FmYRlUNGqwtiHGf0Zl",
+      "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/WvasLtoEHM5f3T6MHnln/0217965735386463cb8a93f7287826a4278aac7f0d089f9da3af6_1796573549263_9f868656.png",
+      "credits": 9,
+      "createdAt": "2026-12-06",
+      "review": "Claude QA: blank board, five well-formed fingers, natural grip, navy cuff, no text or logos, soft shadow. Small brand print on the marker barrel. 1424x800, below 1080p: fine as a reference, upscale or regenerate at 2K for a final start frame."
+    },
+    {
+      "assetId": "brain-pilot-whiteboard-scene-02-video-v01",
+      "sceneId": "scene-02",
+      "type": "video",
+      "file": "production/projects/brain-pilot/generated/videos/brain-pilot-whiteboard-scene-02-video-v01.mp4",
+      "status": "pending_approval",
+      "source": "openart",
+      "model": "vivix-w1",
+      "mode": "image2video",
+      "settings": { "duration": 5, "resolution": "720p", "aspectRatio": "16:9" },
+      "prompt": "Locked-off overhead camera, no camera movement. The hand holding the black marker draws, in one continuous smooth stroke, a simple clean outline of a human brain seen from the side on the white board: the marker tip stays in contact with the board and the black line appears progressively behind the tip, tracing the rounded top of the brain, then the lower curve and a small rounded cerebellum at the back. Natural steady hand motion, same hand, same marker, same framing and lighting as the first frame. No text, no letters, no extra objects. Quiet soft marker squeak on a whiteboard, no music.",
+      "jobId": "vg5zIpVW0fjXuM0ATbB6",
+      "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-video/WvasLtoEHM5f3T6MHnln/job_7a49ea30e650e6ae953abd1df664b2f0_1796573607789_35a81ab3.mp4",
+      "inputAssets": ["brain-pilot-whiteboard-scene-01-reference-v01"],
+      "credits": 25,
+      "createdAt": "2026-12-06",
+      "review": "Claude QA: 5.06 s, 1264x720, 24 fps, has audio. Hand, marker and framing stay consistent; draws a side-view brain with cerebellum and brainstem. Flaw: around 2.5 s some gyri appear ahead of the marker tip instead of being drawn (not strictly progressive). Fine as a capability test; for final use, prompt for outline only and add internal folds in a second clip, or use Veo 3.1."
+    }
+  ]
+}

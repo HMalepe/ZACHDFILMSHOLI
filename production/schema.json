@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Solupair Media production manifest",
+  "type": "object",
+  "required": ["projectId", "title", "styleId", "status", "assets"],
+  "properties": {
+    "projectId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title": { "type": "string" },
+    "styleId": { "type": "string" },
+    "status": { "enum": ["idea", "research", "script", "storyboard", "reference", "generation_pending", "generated", "editing", "review", "approved", "published", "rejected"] },
+    "creditsSpent": { "type": "number", "minimum": 0 },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["assetId", "type", "file", "status", "createdAt"],
+        "properties": {
+          "assetId": { "type": "string" },
+          "sceneId": { "type": "string" },
+          "type": { "enum": ["reference-image", "image", "video", "audio", "poster", "master", "captions"] },
+          "file": { "type": "string", "description": "Repository-relative path" },
+          "status": { "enum": ["draft", "pending_approval", "approved", "rejected", "published"] },
+          "source": { "enum": ["openart", "engine", "manual"] },
+          "model": { "type": "string" },
+          "mode": { "type": "string" },
+          "settings": { "type": "object" },
+          "prompt": { "type": "string" },
+          "jobId": { "type": "string" },
+          "sourceUrl": { "type": "string" },
+          "inputAssets": { "type": "array", "items": { "type": "string" } },
+          "credits": { "type": "number", "minimum": 0 },
+          "createdAt": { "type": "string", "format": "date" },
+          "review": { "type": "string" },
+          "approval": { "type": "object", "required": ["by", "date"], "properties": { "by": { "type": "string" }, "date": { "type": "string" }, "note": { "type": "string" } } },
+          "publishedUrl": { "type": "string" }
+        }
+      }
+    }
+  }
+}

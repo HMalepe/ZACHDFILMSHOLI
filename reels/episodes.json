@@ -1,5 +1,16 @@
 [
   {
+    "slug": "power-zero",
+    "title": "Why is 2⁰ = 1?",
+    "series": "Why? #1",
+    "hook": "Your teacher said it's a rule. It's actually a pattern.",
+    "seconds": 63,
+    "styles": "1 stick figure · South African voice",
+    "video": "/reels/power-zero/power-zero_share.mp4",
+    "poster": "/reels/power-zero/poster.jpg",
+    "notes": "https://github.com/HMalepe/ZACHDFILMSHOLI/blob/main/reels/power-zero/README.md"
+  },
+  {
     "slug": "dyatlov",
     "title": "Dyatlov Pass, 1959",
     "series": "Campfire Stories #1",

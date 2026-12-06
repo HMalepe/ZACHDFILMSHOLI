@@ -121,6 +121,11 @@ renderer and spec file name. The user approves the sheet before anything is rend
 Always render stills of the busiest moments, and of each cut into and out of an insert, and look at them before the full
 render. Deliver the MP4. List every insert with its time, and which claims were hedged and why.
 
+**Accent or logo asked for?** For a regional accent (e.g. South African), run `tools/tts_accent.py <voice> [rate]` in the
+reel folder (edge-tts, free: `en-ZA-LukeNeural`, `en-ZA-LeahNeural`, `en-NG-AbeoNeural`, `en-KE-ChilembaNeural`, …), then
+`make.sh . audio/vo_accent.mp3`. Map number words to digits in `captions.json` so alignment matches. For a watermark,
+run `tools/watermark.sh <slug>.mp4 <logo> <slug>_post.mp4` and make the share copy and poster from the result.
+
 **Publish it to the episode page.** When the reel lives in this repository (`reels/<slug>/`), also:
 1. Make a 720p copy, `reels/<slug>/<slug>_share.mp4` (`ffmpeg -i <slug>.mp4 -vf scale=720:1280 -c:v libx264 -crf 26 -c:a aac -b:a 128k -movflags +faststart <slug>_share.mp4`), and a `poster.jpg` from the hook frame.
 2. Add an entry at the **top** of `reels/episodes.json`: `slug`, `title`, `series` (e.g. "Campfire Stories #2" or "Explainers"), `hook`, `seconds`, `styles`, `video`, `poster` and `notes` (a link to the reel's script and sources).

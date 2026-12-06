@@ -28,6 +28,7 @@ read files and run a shell. Read it fully before your first reel.
 | `plugins/zachdfilms/skills/zachdfilms/tools/splice.py` | overlays insert clips onto the main reel, keeping its audio |
 | `reels/dinosaurs/` | worked example: "What if the dinosaurs never went extinct?" (classic what-if) |
 | `reels/zygote/` | worked example: zygote to embryo (science explainer, plus AI-clip prompts and `splice.sh`) |
+| `reels/power-zero/` | worked example: **Why? #1**, why 2⁰ = 1 (maths explainer, South African voice, logo watermark) |
 | `reels/dyatlov/` | worked example: **Campfire Stories #1**, Dyatlov Pass (mystery series format, 73 s) |
 | `reels/episodes.json` + `index.html` | the website: every episode, newest first (deploys as-is to Vercel or any static host) |
 
@@ -96,6 +97,10 @@ cd reels/<slug>      # write script.json and captions.json here
 cp audio/vo_kokoro.wav audio/vo.wav
 "$PY" "$ENGINE/tools/align.py" audio/vo.wav               # -> audio/words_new.json: every word's start time
 ```
+**Accents** (South African, Nigerian, Kenyan, Irish, Indian, Australian…): `"$PY" -m pip install edge-tts`, then
+`"$PY" "$SKILL/tools/tts_accent.py" en-ZA-LukeNeural +4%` writes `audio/vo_accent.mp3` (free, online, no key). Build with
+`bash "$ENGINE/make.sh" . audio/vo_accent.mp3`, which aligns that take. Number words are often heard as digits, so map them
+in `captions.json` (`{"two": "2"}`); that also gives maths reels digit captions. See `reels/power-zero/`.
 Read the word times, then write:
 - `web/env2.js`: your props (add `<script src="env2.js"></script>` after `env.js` in `web/index.html`).
 - `web/shots.js`: `SHOTS.push({start, end, tr: 'whip'|'cut', draw(ctx, lt, t){...}})`, timed to **line starts** from
@@ -134,6 +139,9 @@ Pull 6–10 frames from the final MP4 and check them too.
 - Add an entry at the **top** of `reels/episodes.json`, and the website shows it.
 - Write `reels/<slug>/README.md`: the claims table (claim, established or hedged, source), plus post copy: a hook title,
   a caption with hashtags, and a **pinned "Sources:" comment**.
+- **Watermark / logo:** `bash "$SKILL/tools/watermark.sh" <slug>.mp4 logo.png <slug>_post.mp4`. It keys out a black
+  background, puts the logo on a small dark tile top-right (clear of captions and side buttons), and encodes the posting copy.
+  Make the share copy and poster from the watermarked file.
 - Keep full-size MP4s out of git (each reel has a `.gitignore`).
 
 ---

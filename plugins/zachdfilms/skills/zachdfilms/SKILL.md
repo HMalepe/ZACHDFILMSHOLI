@@ -119,7 +119,8 @@ renderer and spec file name. The user approves the sheet before anything is rend
 5. **Sound and camera (whiteboard or AI-clip explainers).** Follow `references/sound-design/SOUND_DESIGN.md` and
    `references/camera/CAMERA.md`. `tools/ink_track.py clip.mp4 ink.json` measures when the pen is drawing, and
    `tools/sfx_lib.py` makes the kit's sounds in code (`marker_foley(activity, fps)` turns that into synced marker sound;
-   `python tools/sfx_lib.py out/` previews all 44). Worked example: `production/projects/brain-pilot/edit/` (`mix2.py`, `compose.py`).
+   `python tools/sfx_lib.py out/` previews all 44). Use only the tonal sounds unless you have real recorded foley:
+   code-made noise (marker drag, rustle, whoosh, clicks) was heard as "plastic swishing" and "clapping". Worked example: `production/projects/brain-pilot/edit/` (`mix2.py`, `compose.py`).
 
 ## 6. Review and hand over (fill `templates/review.md`)
 Always render stills of the busiest moments, and of each cut into and out of an insert, and look at them before the full

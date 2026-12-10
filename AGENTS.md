@@ -120,7 +120,8 @@ campfire, mountains, snowfall, tent, footprints, trees, case files with stamps, 
 
 **Sound and camera:** follow `$SKILL/references/sound-design/SOUND_DESIGN.md` (one clean sound per meaningful action,
 SFX under the voice, music ducked) and `$SKILL/references/camera/CAMERA.md` (every move carries information; stay still
-while the viewer reads). For drawn or AI clips, `ink_track.py` + `sfx_lib.marker_foley` give pen sound synced to the ink.
+while the viewer reads). Use **tonal** code sounds only (pops, chimes, pulses, piano): code-made noise (marker drag, rustles, whooshes,
+clicks) sounds like plastic swishing and clapping. Pen foley needs a real recorded sample, timed with `ink_track.py`.
 
 ### Stage 5: Review (non-negotiable)
 ```bash

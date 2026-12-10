@@ -4,6 +4,8 @@
 # can say "SFX-081 heartbeat_soft" and get a sound now, then be swapped for a licensed recording later if wanted.
 #   from sfx_lib import SR, make, marker_foley, piano_bed      (48 kHz mono float32 numpy arrays)
 #   python sfx_lib.py OUTDIR        writes every sound as OUTDIR/<name>.wav to audition
+# WARNING: the noise-based sounds (marker drag, rustle, whoosh, swipe, taps, ticks, cap clicks) sound synthetic: viewers
+# heard them as "plastic swishing" and "clapping". Prefer the tonal ones (pops, chimes, pulses, piano). See SOUND_DESIGN.md.
 import numpy as np
 SR = 48000
 _rng = np.random.default_rng(11)

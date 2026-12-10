@@ -226,7 +226,7 @@
       ],
       "credits": 0,
       "createdAt": "2026-12-10",
-      "review": "Claude QA v2: sound rebuilt to the Explainer Sound Design Kit (synced marker foley, breath, heartbeat, ducked piano) and playbook camera moves added. 15-frame contact sheet plus label-collision fixes checked: labels in frame at full zoom, none over captions or the watermark. -13.9 LUFS. Awaiting user approval."
+      "review": "Sound v3 after user feedback (\"clapping or plastic swishing sound in the background\"): every noise-based effect removed; tonal cues, low-passed heartbeat and ducked piano only. Background noise-like frames 23% -> 0%. -13.7 LUFS. Picture unchanged from v2 (camera moves, labels checked at full zoom). Awaiting user approval."
     }
   ]
 }

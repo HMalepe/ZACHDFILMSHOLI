@@ -1,5 +1,11 @@
 # Sound design: quick reference (from the Explainer Sound Design Kit)
 
+> **Lesson (brain explainer, v2 → v3):** synthesised noise does not pass for real foley. The code marker drag, sleeve
+> rustle, whooshes and swipes read to the viewer as "plastic swishing", and short noise bursts (taps, ticks, cap clicks,
+> desk thud) read as "clapping". **Default to tonal cues only** (sine pops, chimes, pulses, a low-passed heartbeat) plus
+> the piano bed. Use `marker_foley`, rustles, whooshes and clicks only with real recorded samples, and audition the
+> background on its own (mix minus voice) before delivering. Check: `noise-like frames` should be about 0%.
+
 Source kit, kept unchanged in this folder: `Explainer_Sound_Design_Kit.docx` (full guide), `sound_effect_manifest_120.csv`
 (125 rows: ID, category, filename, search keywords, best use, notes), `KIT_README.txt`. The kit has **no audio**; it is a plan.
 Our answer is `tools/sfx_lib.py`: the sounds made in code, free, no licence records needed.

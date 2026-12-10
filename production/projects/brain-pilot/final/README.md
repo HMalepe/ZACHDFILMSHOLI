@@ -25,6 +25,12 @@
   and heartbeat), then the neuron and synapse, and a pull-out wide for the network. Labels ride inside the camera;
   captions and watermark stay fixed on top. Zoom stays at or under 1.42x.
 
+## Vertical cut (9:16, TikTok / Reels / Shorts)
+`brain-explainer_vertical_share.mp4` (720p; the 1080x1920 master is rebuilt by `edit/compose_vertical.py`). Same clips and
+sound v3, no extra credits. Title band "How your brain actually works" on top, the board in the middle with its own
+crop camera (it follows the drawing and pushes into the brain for the network ending), and larger captions below the board,
+all inside the platform safe zone. The script checks that every label stays fully inside the crop while it is on screen.
+
 ## Credits
 480 credits for this batch (6 × 80), plus the earlier 34-credit test, so **514 in total** for the project.
 Clip 5 came out with a camera zoom and the second neuron in the wrong place, and is not used. On your call ("stay at
@@ -39,6 +45,7 @@ python ../../../../plugins/zachdfilms/skills/zachdfilms/tools/ink_track.py piece
 python mix3.py                        # kit venv python -> audio/mix.wav (mix2.py = v2 with noise foley, sfx.py/mix.py = v1)
 node net.js geom.json net 13.6        # before assemble, if net/ is missing
 python3 compose.py                    # labels, captions, watermark, end card, audio -> brain-explainer_master.mp4
+python3 compose_vertical.py           # 9:16 cut -> brain-explainer_vertical.mp4 (needs labels/ from compose.py)
 ```
 
 ## Claims (all on screen as said; sources in `../sources.md`)

@@ -227,6 +227,28 @@
       "credits": 0,
       "createdAt": "2026-12-10",
       "review": "Sound v3 after user feedback (\"clapping or plastic swishing sound in the background\"): every noise-based effect removed; tonal cues, low-passed heartbeat and ducked piano only. Background noise-like frames 23% -> 0%. -13.7 LUFS. Picture unchanged from v2 (camera moves, labels checked at full zoom). Awaiting user approval."
+    },
+    {
+      "assetId": "brain-pilot-vertical-v01",
+      "sceneId": "master-vertical",
+      "type": "master",
+      "file": "production/projects/brain-pilot/final/brain-explainer_vertical_share.mp4",
+      "status": "pending_approval",
+      "source": "edit",
+      "settings": {
+        "master": "1080x1920 30fps 71s (not in git, rebuild via edit/compose_vertical.py)",
+        "share": "720x1280"
+      },
+      "inputAssets": [
+        "brain-pilot-whiteboard-c1-outline-v01",
+        "brain-pilot-whiteboard-c2-lobes-v01",
+        "brain-pilot-whiteboard-c3-cerebellum-v01",
+        "brain-pilot-whiteboard-c4-neuron-v01",
+        "brain-pilot-whiteboard-c5-synapse-v02"
+      ],
+      "credits": 0,
+      "createdAt": "2026-12-10",
+      "review": "Claude QA: 9:16 cut for TikTok/Reels/Shorts from the same clips and sound v3 (no new credits). Own crop camera and label positions; automated check: every label fully inside the crop for its whole time on screen. 14 + 8 frame contact sheets checked: title band, captions below the board inside the safe zone, push-in on the brain for the network ending. Awaiting user approval."
     }
   ]
 }

@@ -17,3 +17,9 @@ Same 36 words read by each voice. `00-all-voices.mp4` plays them back to back wi
 | 11 | 11-kokoro-george.mp3 | bm_george | Kokoro (offline) | 151 | yes (Apache-2.0) |
 
 Default pick: 1 (Andrew). Backup: 2 (Ava). These are tests, not approved assets; they are not on the public site.
+
+## Shortlist (user's picks): full script reads
+| File | Voice | Rate | Length |
+|---|---|---|---|
+| full-ryan-uk.mp3 | en-GB-RyanNeural | +8% | 69.1 s |
+| full-william-au.mp3 | en-AU-WilliamMultilingualNeural | +0% | 66.4 s |

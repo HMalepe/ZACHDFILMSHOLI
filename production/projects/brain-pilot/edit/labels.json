@@ -1,0 +1,134 @@
+[
+ {
+  "id": "brain",
+  "text": "your brain &middot; about 1.4 kg",
+  "kind": "ink",
+  "size": 32
+ },
+ {
+  "id": "three",
+  "text": "3 main parts",
+  "kind": "note",
+  "size": 32
+ },
+ {
+  "id": "cerebrum",
+  "text": "cerebrum",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "cortex",
+  "text": "cortex = wrinkled outer layer",
+  "kind": "ink",
+  "size": 32
+ },
+ {
+  "id": "frontal",
+  "text": "frontal",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "parietal",
+  "text": "parietal",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "temporal",
+  "text": "temporal",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "occipital",
+  "text": "occipital",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "lobesnote",
+  "text": "simplified lobe map",
+  "kind": "note",
+  "size": 32
+ },
+ {
+  "id": "brainstem",
+  "text": "brainstem",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "spinal",
+  "text": "spinal cord",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "cerebellum",
+  "text": "cerebellum",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "auto",
+  "text": "breathing &middot; heartbeat",
+  "kind": "note",
+  "size": 32
+ },
+ {
+  "id": "neuron",
+  "text": "neuron",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "billion",
+  "text": "about 86 billion in your brain",
+  "kind": "note",
+  "size": 32
+ },
+ {
+  "id": "signal",
+  "text": "electrical signal",
+  "kind": "ink",
+  "size": 32
+ },
+ {
+  "id": "axon",
+  "text": "axon",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "synapse",
+  "text": "synapse (the gap)",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "chem",
+  "text": "chemical messengers",
+  "kind": "ink",
+  "size": 32
+ },
+ {
+  "id": "networks",
+  "text": "networks",
+  "kind": "tag",
+  "size": 34
+ },
+ {
+  "id": "simple",
+  "text": "simplified map: regions work together",
+  "kind": "note",
+  "size": 32
+ },
+ {
+  "id": "brandname",
+  "text": "Solupair Media",
+  "kind": "brand",
+  "size": 58
+ }
+]

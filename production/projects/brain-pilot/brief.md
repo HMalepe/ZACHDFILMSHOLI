@@ -5,7 +5,7 @@
 - Audience: General public and educational audiences
 - Proposed runtime: 60–90 seconds
 - Format: 16:9 master; optional 9:16 cut-down after approval
-- Status: reference (capability test done; see manifest.json)
+- Status: review (final cut v01 in final/, pending approval)
 
 ## Learning objective
 After watching, the viewer should understand at a high level that the brain is an organ made of specialised regions and networks that process information and coordinate body functions.

@@ -13,11 +13,18 @@
 - **Voice:** William (`en-AU-WilliamMultilingualNeural`, free via edge-tts), aligned word by word.
 - **Labels, captions, violet signal and network animation, watermark, end card:** typeset and drawn in code, never by AI
   (`edit/labels.js`, `edit/net.js`, `edit/compose.py`).
-- **Sound (all synthesised in code, no samples, `edit/sfx.py`, mix `edit/mix.py`):** marker squeaks while the hand draws; a riser
-  intro; taps on "three main parts"; a pop on each label; four rising chimes on the four lobes; **a breath on "breathing"
-  and a lub-dub heartbeat on "heart beating"**; an electric zap on "electrical signal"; bubbly pops on "chemical messengers";
-  a shimmer on "billions firing together"; chimes on "thought, memory, movement"; an ambient pad that ducks under the voice;
-  and a closing chime on the logo.
+- **Sound v2 (built to the Explainer Sound Design Kit, all synthesised in code, no samples; `edit/mix2.py` using the skill's
+  `tools/sfx_lib.py`):** marker foley that follows the real pen strokes (measured from the picture with `tools/ink_track.py`),
+  a soft sleeve rustle with hand movement, the cap clicked off at the start and back on with the marker set down at the end;
+  taps on "three main parts"; pops on labels; four rising chimes on the four lobes; **a breath in and out on "breathing" and a
+  soft lub-dub heartbeat on "heart beating"**; an electric pulse and hum on "electrical signal"; bubbles on "chemical
+  messengers"; pulses, drops and node pops synced to the code-drawn network; ticks on "thought, memory, movement"; a closing
+  low hit and success tone on the logo. Bed: quiet room tone plus a minimal ambient piano ducked under the voice; foley highs
+  soften while William speaks. -13.9 LUFS.
+- **Camera (from the Camera Angles & Shots Playbook, explainer sequence B):** a virtual camera moves over the finished frame
+  (`CAM` keys in `edit/compose.py`): wide master, push in on the cortex, the brainstem and the cerebellum (with the breath
+  and heartbeat), then the neuron and synapse, and a pull-out wide for the network. Labels ride inside the camera;
+  captions and watermark stay fixed on top. Zoom stays at or under 1.42x.
 
 ## Credits
 480 credits for this batch (6 × 80), plus the earlier 34-credit test, so **514 in total** for the project.
@@ -27,8 +34,10 @@ Clip 5 came out with a camera zoom and the second neuron in the wrong place, and
 ## Rebuild
 ```bash
 cd production/projects/brain-pilot/edit
-python sfx.py && python mix.py        # kit venv python
 python3 assemble.py                   # cuts the clips to the voice
+# pen activity for the marker foley (skip the held frames):
+python ../../../../plugins/zachdfilms/skills/zachdfilms/tools/ink_track.py pieces/base.mp4 audio/ink.json --skip 9.67:15.0,23.03:26.0,33.4:39.6,54.47:68.0
+python mix2.py                        # kit venv python -> audio/mix.wav (sfx.py/mix.py are the older v1 sound)
 node net.js geom.json net 13.6        # before assemble, if net/ is missing
 python3 compose.py                    # labels, captions, watermark, end card, audio -> brain-explainer_master.mp4
 ```

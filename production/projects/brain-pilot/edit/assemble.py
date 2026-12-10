@@ -41,7 +41,7 @@ for i, p in enumerate(P):
     else:
         a, fx, fy = p[2], p[4][0], p[4][1]; d = ENDS[i] - t; n = int(round(d * FPS))
         # gentle push-in and back out on the held frame so it never looks frozen
-        z = f"1+0.045*sin(PI*on/{n})"
+        z = "1"   # camera moves now happen in compose.py (CAM keys), after the labels
         run(['ffmpeg', '-v', 'error', '-y', '-ss', str(a), '-i', C[c], '-frames:v', '1', '-update', '1', 'pieces/still.png'])
         zp = f"zoompan=z='{z}':x='max(0,min(iw-iw/zoom,{fx*2}-iw/zoom/2))':y='max(0,min(ih-ih/zoom,{fy*2}-ih/zoom/2))':s={W}x{H}:fps={FPS}"
         if len(p) > 5:   # overlay a frame sequence (code animation) on the still before the camera move

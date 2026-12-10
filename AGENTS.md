@@ -26,6 +26,9 @@ read files and run a shell. Read it fully before your first reel.
 | `plugins/zachdfilms/skills/zachdfilms/styles/gallery.html` | scrolling picture gallery with "Pick for me" (serve the folder) |
 | `plugins/zachdfilms/skills/zachdfilms/tools/pickgrid.py` | prints a numbered picture grid of 20 styles (`--for "bakery"`, `--page 2`, `--search neon`) |
 | `plugins/zachdfilms/skills/zachdfilms/tools/splice.py` | overlays insert clips onto the main reel, keeping its audio |
+| `plugins/zachdfilms/skills/zachdfilms/tools/sfx_lib.py` | 44 code-made explainer sounds (marker, pops, whooshes, heartbeat, breath, beds) named after the sound kit |
+| `plugins/zachdfilms/skills/zachdfilms/tools/ink_track.py` | measures when a drawing clip is inking, to sync marker foley |
+| `plugins/zachdfilms/skills/zachdfilms/references/` | sound design kit (`sound-design/SOUND_DESIGN.md`) and camera playbook (`camera/CAMERA.md`) |
 | `reels/dinosaurs/` | worked example: "What if the dinosaurs never went extinct?" (classic what-if) |
 | `reels/zygote/` | worked example: zygote to embryo (science explainer, plus AI-clip prompts and `splice.sh`) |
 | `reels/power-zero/` | worked example: **Why? #1**, why 2⁰ = 1 (maths explainer, South African voice, logo watermark) |
@@ -114,6 +117,10 @@ Building blocks in the engine (`web/lib.js`, `chars.js`, `env.js`): `drawStick` 
 silhouettes, **pass `hat: 'none'`** or it wears the pirate bandana), `kf`, `ease`, `backOut`, `shake`, `burst`, `puff`,
 `sparkle`, `sweat`, `drawCloud`, `drawSun`, `text`, `darkness`. The worked reels add more you can copy: night sky,
 campfire, mountains, snowfall, tent, footprints, trees, case files with stamps, cells, organs, rulers and badges.
+
+**Sound and camera:** follow `$SKILL/references/sound-design/SOUND_DESIGN.md` (one clean sound per meaningful action,
+SFX under the voice, music ducked) and `$SKILL/references/camera/CAMERA.md` (every move carries information; stay still
+while the viewer reads). For drawn or AI clips, `ink_track.py` + `sfx_lib.marker_foley` give pen sound synced to the ink.
 
 ### Stage 5: Review (non-negotiable)
 ```bash

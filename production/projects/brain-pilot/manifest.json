@@ -226,7 +226,7 @@
       ],
       "credits": 0,
       "createdAt": "2026-12-10",
-      "review": "Claude QA: 18-frame contact sheet checked; labels in sync with words, no label covers a caption, watermark clear, end card. -13.9 LUFS. Awaiting user approval."
+      "review": "Claude QA v2: sound rebuilt to the Explainer Sound Design Kit (synced marker foley, breath, heartbeat, ducked piano) and playbook camera moves added. 15-frame contact sheet plus label-collision fixes checked: labels in frame at full zoom, none over captions or the watermark. -13.9 LUFS. Awaiting user approval."
     }
   ]
 }

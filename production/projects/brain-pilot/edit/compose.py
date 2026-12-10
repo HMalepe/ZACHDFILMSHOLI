@@ -18,19 +18,19 @@ L = [
  ('parietal', 'parietal', 'tag', 720, 290, at('parietal'), 26.0),
  ('temporal', 'temporal', 'tag', 560, 615, at('temporal'), 26.0),
  ('occipital', 'occipital', 'tag', 900, 480, at('occipital'), 26.0),
- ('lobesnote', 'simplified lobe map', 'note', 1250, 60, at('lobes'), 26.0),
+ ('lobesnote', 'simplified lobe map', 'note', 1120, 60, at('lobes'), 26.0),
  ('brainstem', 'brainstem', 'tag', 400, 770, at('brainstem'), 39.4),
  ('spinal', 'spinal cord', 'tag', 400, 890, at('spinal'), 39.4),
  ('cerebellum', 'cerebellum', 'tag', 1050, 700, 33.5, 39.4),
- ('auto', 'breathing &middot; heartbeat', 'note', 1120, 470, at('breathing'), 39.4),
+ ('auto', 'breathing &middot; heartbeat', 'note', 990, 870, at('breathing'), 39.4),
  ('neuron', 'neuron', 'tag', 1040, 48, at('neurons'), 68.0),
- ('billion', 'about 86 billion in your brain', 'note', 1050, 850, at('86'), 47.0),
+ ('billion', 'about 86 billion in your brain', 'note', 1050, 700, at('86'), 47.0),
  ('signal', 'electrical signal', 'ink', 1180, 330, at('electrical'), 48.9),
  ('axon', 'axon', 'tag', 1330, 196, at('axon'), 52.7),
  ('synapse', 'synapse (the gap)', 'tag', 1020, 395, at('synapse'), 68.0),
  ('chem', 'chemical messengers', 'ink', 1170, 612, at('chemical'), 57.0),
  ('networks', 'networks', 'tag', 420, 150, at('networks'), 68.0),
- ('simple', 'simplified map: regions work together', 'note', 1080, 905, at('simplification'), 68.0),
+ ('simple', 'simplified map: regions work together', 'note', 1060, 850, at('simplification'), 68.0),
 ]
 L += json.load(open('labels_late.json')) if os.path.exists('labels_late.json') else []
 json.dump([{'id': a, 'text': b, 'kind': c, 'size': 34 if c == 'tag' else 32} for a, b, c, *_ in L] + [{'id': 'brandname', 'text': 'Solupair Media', 'kind': 'brand', 'size': 58}], open('labels.json', 'w'), indent=1)
@@ -64,6 +64,26 @@ Style: Cap,Poppins Medium,46,&H00FFFFFF,&H00FFFFFF,&H3A1C1414,&H3A1C1414,0,0,0,0
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + '\n'.join(ev) + '\n')
 
+
+# ---- camera (Camera Playbook, "hand-drawn page demonstration": overhead master -> close-up of the completed
+# label -> overhead progression -> wider reveal). Keys: (time, zoom, focus x, focus y); eased between keys.
+CAM = [(0, 1, 960, 540), (9.6, 1, 700, 470), (11.2, 1.22, 700, 470), (14.3, 1.22, 700, 470), (15.0, 1, 700, 470),
+       (23.1, 1, 680, 470), (24.6, 1.1, 680, 470), (25.4, 1.1, 680, 470), (26.0, 1, 680, 470),
+       (33.4, 1, 830, 720), (34.8, 1.42, 830, 720), (38.9, 1.42, 830, 720), (39.8, 1, 960, 540),
+       (43.6, 1, 1300, 330), (45.2, 1.25, 1300, 330), (52.2, 1.25, 1300, 330), (53.3, 1.4, 1330, 400),
+       (54.7, 1.4, 1330, 400), (56.2, 1, 960, 540), (68.0, 1.03, 900, 500), (71.0, 1.03, 900, 500)]
+def cam_expr(k):  # piecewise smoothstep in output frame time (t = on/30), nested if()
+    e = str(CAM[-1][k])
+    for (t0, *v0), (t1, *v1) in reversed(list(zip(CAM, CAM[1:]))):
+        a, b = v0[k - 1], v1[k - 1]
+        u = f"((on/30-{t0})/{t1 - t0})"
+        seg = f"({a}+({b - a})*{u}*{u}*(3-2*{u}))" if a != b else f"{a}"
+        e = f"if(lt(on/30,{t1}),{seg},{e})"
+    return e
+Z, FX, FY = cam_expr(1), cam_expr(2), cam_expr(3)
+cam_f = (f"scale={W*2}:{H*2}:flags=lanczos,zoompan=z='{Z}':x='max(0,min(iw-iw/zoom,2*({FX})-iw/zoom/2))'"
+         f":y='max(0,min(ih-ih/zoom,2*({FY})-ih/zoom/2))':d=1:s={W}x{H}:fps=30,setsar=1")
+
 # ---- ffmpeg graph
 inp = ['-i', 'pieces/base.mp4', '-i', 'audio/mix.wav', '-loop', '1', '-t', str(T), '-i', 'wm.png',
        '-loop', '1', '-t', str(T), '-i', 'logo_big.png', '-f', 'lavfi', '-i', f'color=c=0xECECEE:s={W}x{H}:d={T}:r=30']
@@ -73,7 +93,7 @@ for (lid, _, _, x, y, a, b) in L:
     inp += ['-loop', '1', '-t', str(T), '-i', f'labels/{lid}.png']
     fl.append(f"[{n}:v]format=rgba,fade=in:st={a}:d=0.25:alpha=1,fade=out:st={b - 0.3}:d=0.3:alpha=1[l{n}]")
     fl.append(f"[{cur}][l{n}]overlay={x}:{y}:enable='between(t,{a},{b})'[v{n}]"); cur = f'v{n}'; n += 1
-fl.append(f"[{cur}]ass=captions.ass:fontsdir=fonts[vc]")
+fl.append(f"[{cur}]{cam_f},ass=captions.ass:fontsdir=fonts[vc]")
 fl.append("[2:v]format=rgba,colorchannelmixer=aa=0.9[wm]")
 fl.append(f"[vc][wm]overlay=W-w-36:30[vw]")
 fl.append(f"[4:v]format=rgba,fade=in:st={END_CARD}:d=0.6:alpha=1[card]")

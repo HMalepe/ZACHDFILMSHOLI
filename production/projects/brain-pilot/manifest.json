@@ -2,8 +2,8 @@
   "projectId": "brain-pilot",
   "title": "How the Human Brain Works",
   "styleId": "whiteboard-line-art",
-  "status": "reference",
-  "creditsSpent": 34,
+  "status": "review",
+  "creditsSpent": 514,
   "assets": [
     {
       "assetId": "brain-pilot-whiteboard-scene-01-reference-v01",
@@ -14,7 +14,11 @@
       "source": "openart",
       "model": "byte-plus-seedream-5-5",
       "mode": "text2image",
-      "settings": { "resolution": "1K", "aspectRatio": "16:9", "imageCount": 1 },
+      "settings": {
+        "resolution": "1K",
+        "aspectRatio": "16:9",
+        "imageCount": 1
+      },
       "prompt": "Top-down overhead photograph of a clean matte white whiteboard filling the whole frame, evenly lit with soft diffuse studio light and no glare or reflections. A realistic adult human right hand enters from the lower right corner, holding a black chisel-tip dry-erase marker with its tip just touching the board near the centre, about to start drawing. Natural relaxed grip, five correctly formed fingers, short clean nails, plain dark navy sleeve cuff at the wrist, no jewellery. The board is completely blank: no text, no drawings, no logos. Calm minimal composition with generous negative space, photorealistic, sharp focus on the marker tip, subtle natural shadow of the hand on the board, educational explainer video still.",
       "jobId": "m7FmYRlUNGqwtiHGf0Zl",
       "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/WvasLtoEHM5f3T6MHnln/0217965735386463cb8a93f7287826a4278aac7f0d089f9da3af6_1796573549263_9f868656.png",
@@ -31,14 +35,198 @@
       "source": "openart",
       "model": "vivix-w1",
       "mode": "image2video",
-      "settings": { "duration": 5, "resolution": "720p", "aspectRatio": "16:9" },
+      "settings": {
+        "duration": 5,
+        "resolution": "720p",
+        "aspectRatio": "16:9"
+      },
       "prompt": "Locked-off overhead camera, no camera movement. The hand holding the black marker draws, in one continuous smooth stroke, a simple clean outline of a human brain seen from the side on the white board: the marker tip stays in contact with the board and the black line appears progressively behind the tip, tracing the rounded top of the brain, then the lower curve and a small rounded cerebellum at the back. Natural steady hand motion, same hand, same marker, same framing and lighting as the first frame. No text, no letters, no extra objects. Quiet soft marker squeak on a whiteboard, no music.",
       "jobId": "vg5zIpVW0fjXuM0ATbB6",
       "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-video/WvasLtoEHM5f3T6MHnln/job_7a49ea30e650e6ae953abd1df664b2f0_1796573607789_35a81ab3.mp4",
-      "inputAssets": ["brain-pilot-whiteboard-scene-01-reference-v01"],
+      "inputAssets": [
+        "brain-pilot-whiteboard-scene-01-reference-v01"
+      ],
       "credits": 25,
       "createdAt": "2026-12-06",
       "review": "Claude QA: 5.06 s, 1264x720, 24 fps, has audio. Hand, marker and framing stay consistent; draws a side-view brain with cerebellum and brainstem. Flaw: around 2.5 s some gyri appear ahead of the marker tip instead of being drawn (not strictly progressive). Fine as a capability test; for final use, prompt for outline only and add internal folds in a second clip, or use Veo 3.1."
+    },
+    {
+      "assetId": "brain-pilot-whiteboard-c1-outline-v01",
+      "sceneId": "c1",
+      "type": "video",
+      "file": "production/projects/brain-pilot/generated/videos/brain-pilot-whiteboard-c1-outline-v01.mp4",
+      "status": "pending_approval",
+      "source": "openart",
+      "model": "vivix-w1",
+      "mode": "image2video",
+      "settings": {
+        "duration": 8,
+        "resolution": "1080p",
+        "aspectRatio": "16:9",
+        "videoCount": 1,
+        "enhancePrompt": false
+      },
+      "prompt": "The hand draws a clean side-view outline of a human brain on the left half of the board: rounded top, lower curve, front and back. Outline only, no inner folds yet. Locked-off overhead camera, no camera movement. Same hand, same black marker, same board, lighting and framing as the first frame. The marker tip stays in contact with the board and every new line appears progressively behind the tip, never ahead of it. Lines already on the board stay exactly as they are. No text, letters or numbers. Soft marker sound, no music.",
+      "jobId": "jkPiWvv1AijfHmfsA72P",
+      "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-video/WvasLtoEHM5f3T6MHnln/job_b67db79cb24bb62ff162037e227b37b1_1796920484780_618adb48.mp4",
+      "inputAssets": [
+        "brain-pilot-whiteboard-scene-01-reference-v01"
+      ],
+      "credits": 80,
+      "createdAt": "2026-12-10",
+      "review": "Claude QA: 8.04 s, 1920x1072, 24 fps, has audio. Clean side-view brain, consistent hand and framing. Ignored outline-only: folds drawn in the same clip, a few appear slightly ahead of the tip around 3 s. Ends with an open curve at the lower back (room for the cerebellum). Approved final batch (480)."
+    },
+    {
+      "assetId": "brain-pilot-whiteboard-c2-lobes-v01",
+      "sceneId": "c2",
+      "type": "video",
+      "file": "production/projects/brain-pilot/generated/videos/brain-pilot-whiteboard-c2-lobes-v01.mp4",
+      "status": "pending_approval",
+      "source": "openart",
+      "model": "vivix-w1",
+      "mode": "image2video",
+      "settings": {
+        "duration": 8,
+        "resolution": "1080p",
+        "aspectRatio": "16:9",
+        "videoCount": 1,
+        "enhancePrompt": false
+      },
+      "prompt": "The hand moves back to the brain drawing and, slowly and carefully, draws three thin dividing lines across it that split the brain into four lobe regions: one curving line from the top down the middle, one line separating the lower side region, and one short line near the back. The brain's folds are already drawn; do not add more folds. Locked-off overhead camera, no camera movement. Same hand, same black marker, same board, lighting and framing as the first frame. The marker tip stays in contact with the board and every new line appears progressively behind the tip, never ahead of it. Lines already on the board stay exactly as they are. No text, letters or numbers. Soft marker sound, no music.",
+      "jobId": "x40dypnw6kBqCP6mvH6t",
+      "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-video/WvasLtoEHM5f3T6MHnln/job_0b971615c3fb034f9fdcc9054f34065a_1796920931961_11011e3e.mp4",
+      "inputAssets": [
+        "brain-pilot-whiteboard-c1-outline-v01"
+      ],
+      "credits": 80,
+      "createdAt": "2026-12-10",
+      "review": "Claude QA: draws one central dividing line (reads as the central sulcus) and closes the back of the brain with a double curve; not three lobe lines. Progressive behind the tip. Lobe names placed in post. Prompt adapted from the plan: folds clause dropped because C1 already drew them."
+    },
+    {
+      "assetId": "brain-pilot-whiteboard-c3-cerebellum-v01",
+      "sceneId": "c3",
+      "type": "video",
+      "file": "production/projects/brain-pilot/generated/videos/brain-pilot-whiteboard-c3-cerebellum-v01.mp4",
+      "status": "pending_approval",
+      "source": "openart",
+      "model": "vivix-w1",
+      "mode": "image2video",
+      "settings": {
+        "duration": 8,
+        "resolution": "1080p",
+        "aspectRatio": "16:9",
+        "videoCount": 1,
+        "enhancePrompt": false
+      },
+      "prompt": "The hand draws a small rounded cerebellum tucked under the back of the brain, at the lower right of the brain drawing, filled with fine parallel curved lines, then draws a short brainstem going straight down from the underside of the brain into the top of the spinal cord. Locked-off overhead camera, no camera movement. Same hand, same black marker, same board, lighting and framing as the first frame. The marker tip stays in contact with the board and every new line appears progressively behind the tip, never ahead of it. Lines already on the board stay exactly as they are. No text, letters or numbers. Soft marker sound, no music.",
+      "jobId": "16zuaffLXCUZ9mcOyAcF",
+      "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-video/WvasLtoEHM5f3T6MHnln/job_2505f53373c7daf46caa7e6ce1f432a4_1796921571487_2494fb80.mp4",
+      "inputAssets": [
+        "brain-pilot-whiteboard-c2-lobes-v01"
+      ],
+      "credits": 80,
+      "createdAt": "2026-12-10",
+      "review": "Claude QA: strong. Cerebellum with fine parallel lines under the back, brainstem into spinal cord, progressive behind the tip. Hand covers part of the cerebellum in the last frame."
+    },
+    {
+      "assetId": "brain-pilot-whiteboard-c4-neuron-v01",
+      "sceneId": "c4",
+      "type": "video",
+      "file": "production/projects/brain-pilot/generated/videos/brain-pilot-whiteboard-c4-neuron-v01.mp4",
+      "status": "pending_approval",
+      "source": "openart",
+      "model": "vivix-w1",
+      "mode": "image2video",
+      "settings": {
+        "duration": 8,
+        "resolution": "1080p",
+        "aspectRatio": "16:9",
+        "videoCount": 1,
+        "enhancePrompt": false
+      },
+      "prompt": "The hand moves to the empty right half of the board and draws one neuron in the upper right area: a small round cell body with short branching dendrites, then a long straight axon running horizontally to the right and ending about three quarters of the way across the board in a few small branches. Leave empty space to the right of the axon's end. Locked-off overhead camera, no camera movement. Same hand, same black marker, same board, lighting and framing as the first frame. The marker tip stays in contact with the board and every new line appears progressively behind the tip, never ahead of it. Lines already on the board stay exactly as they are. No text, letters or numbers. Soft marker sound, no music.",
+      "jobId": "MktTbldRq0GcDRWE5JSM",
+      "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-video/WvasLtoEHM5f3T6MHnln/job_e438d43ab7cffc6c597dc1b2a157c66a_1796922156811_8f1c1df1.mp4",
+      "inputAssets": [
+        "brain-pilot-whiteboard-c3-cerebellum-v01"
+      ],
+      "credits": 80,
+      "createdAt": "2026-12-10",
+      "review": "Claude QA: clean neuron, cell body, dendrites, long axon, terminal branches; progressive. Axon ends near x 1640, little room on the right."
+    },
+    {
+      "assetId": "brain-pilot-whiteboard-c5-synapse-v01",
+      "sceneId": "c5",
+      "type": "video",
+      "file": "production/projects/brain-pilot/generated/videos/brain-pilot-whiteboard-c5-synapse-v01.mp4",
+      "status": "pending_approval",
+      "source": "openart",
+      "model": "vivix-w1",
+      "mode": "image2video",
+      "settings": {
+        "duration": 8,
+        "resolution": "1080p",
+        "aspectRatio": "16:9",
+        "videoCount": 1,
+        "enhancePrompt": false
+      },
+      "prompt": "The hand draws a second neuron just below the branching end of the first neuron's axon: its dendrites reach up close to the axon's end but leave a small clear gap between the two cells. Then the hand dots a few small dots inside that gap, and finally draws a bold arrow running along the first neuron's axon, pointing toward the gap. Locked-off overhead camera, no camera movement. Same hand, same black marker, same board, lighting and framing as the first frame. The marker tip stays in contact with the board and every new line appears progressively behind the tip, never ahead of it. Lines already on the board stay exactly as they are. No text, letters or numbers. Soft marker sound, no music.",
+      "jobId": "WboeneeXZUSrzZAGmKNM",
+      "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-video/WvasLtoEHM5f3T6MHnln/job_970a7d07e8a72bf79ff927c656162f0c_1796922818735_c1fe1377.mp4",
+      "inputAssets": [
+        "brain-pilot-whiteboard-c4-neuron-v01"
+      ],
+      "credits": 80,
+      "createdAt": "2026-12-10",
+      "review": "Claude QA: FAIL for final use. Camera pushes in about 1.6x at ~2.4 s (breaks locked-off continuity). Second neuron drawn under the first cell body, not at the axon terminal; arrow points left toward dots near the cell body, so the synapse reads anatomically wrong. Do not use after 2.3 s."
+    },
+    {
+      "assetId": "brain-pilot-whiteboard-c5-synapse-v02",
+      "sceneId": "c5",
+      "type": "video",
+      "file": "production/projects/brain-pilot/generated/videos/brain-pilot-whiteboard-c5-synapse-v02.mp4",
+      "status": "pending_approval",
+      "source": "openart",
+      "model": "vivix-w1",
+      "mode": "image2video",
+      "settings": {
+        "duration": 8,
+        "resolution": "1080p",
+        "aspectRatio": "16:9",
+        "videoCount": 1,
+        "enhancePrompt": false
+      },
+      "prompt": "The whole board stays in view the entire time: the camera does not zoom, pan or move at all. The hand draws a second neuron on the right side of the board, directly below the branching end of the first neuron's long axon: a small round cell body with branching dendrites, whose topmost dendrites reach up toward the axon's branching end and stop just short of it, leaving a small clear gap. Then the hand dots four small dots inside that gap between the axon's branching end and the second neuron. Finally the hand draws a short arrow just above the first neuron's axon, pointing to the right, toward the axon's branching end. Locked-off overhead camera. Same hand, same black marker, same board, lighting and framing as the first frame. The marker tip stays in contact with the board and every new line appears progressively behind the tip, never ahead of it. Lines already on the board stay exactly as they are. No text, letters or numbers. Soft marker sound, no music.",
+      "jobId": "S7Ho1iCnMeltFDk3vF99",
+      "sourceUrl": "https://cdn.openart.ai/openart-ai/production/2026-12/create-video/WvasLtoEHM5f3T6MHnln/job_52f0f524206b9db5b4a8e6361218410b_1796923060628_a39c9d6f.mp4",
+      "inputAssets": [
+        "brain-pilot-whiteboard-c4-neuron-v01"
+      ],
+      "credits": 80,
+      "createdAt": "2026-12-10",
+      "review": "Claude QA: camera locked, continuity holds. Second neuron below the axon (nearer its middle than its terminal), messenger dots in the gap, arrow above the axon pointing toward the terminal. Readable as a simplified synapse. Replaces planned C6 (user chose: stay at 480, swap clip 6); network ending drawn in code."
+    },
+    {
+      "assetId": "brain-pilot-master-v01",
+      "sceneId": "master",
+      "type": "master",
+      "file": "production/projects/brain-pilot/final/brain-explainer_share.mp4",
+      "status": "pending_approval",
+      "source": "edit",
+      "settings": {
+        "master": "1920x1080 30fps 71s (not in git, rebuild via edit/)",
+        "share": "1280x720"
+      },
+      "inputAssets": [
+        "brain-pilot-whiteboard-c1-outline-v01",
+        "brain-pilot-whiteboard-c2-lobes-v01",
+        "brain-pilot-whiteboard-c3-cerebellum-v01",
+        "brain-pilot-whiteboard-c4-neuron-v01",
+        "brain-pilot-whiteboard-c5-synapse-v02"
+      ],
+      "credits": 0,
+      "createdAt": "2026-12-10",
+      "review": "Sound v3 after user feedback (\"clapping or plastic swishing sound in the background\"): every noise-based effect removed; tonal cues, low-passed heartbeat and ducked piano only. Background noise-like frames 23% -> 0%. -13.7 LUFS. Picture unchanged from v2 (camera moves, labels checked at full zoom). Awaiting user approval."
     }
   ]
 }

@@ -1,0 +1,126 @@
+﻿ID,Category,Suggested filename,Search keywords,Best use,Production notes
+SFX-001,Drawing & Writing,marker_paper_short_stroke.wav,marker writing on paper short stroke,"Short labels, quick lines",Sync tightly to each hand stroke; keep dry and close.
+SFX-002,Drawing & Writing,marker_paper_long_stroke.wav,marker writing on paper long stroke,Long outlines and underlines,Use a continuous take; trim to match the stroke.
+SFX-003,Drawing & Writing,marker_paper_circle.wav,marker drawing circle on paper,"Circles, callouts, loops",Choose a take with a complete circular motion.
+SFX-004,Drawing & Writing,marker_paper_scribble.wav,marker scribbling on paper,Quick sketching and filled shapes,Use briefly; avoid masking narration.
+SFX-005,Drawing & Writing,marker_paper_thick_tip.wav,broad tip marker stroke on paper,Bold outlines and headings,"A fuller, slightly rough marker texture."
+SFX-006,Drawing & Writing,fine_liner_writing.wav,fine liner pen writing on paper,Small annotations and detail,"Use for delicate, precise marks."
+SFX-007,Drawing & Writing,ballpoint_writing.wav,ballpoint pen writing close up,Handwritten notes,"A lighter, finer writing texture."
+SFX-008,Drawing & Writing,pencil_writing.wav,pencil writing on paper close up,Draft notes and sketch labels,Keep the pencil texture soft.
+SFX-009,Drawing & Writing,pencil_sketch_fast.wav,pencil sketching quickly on paper,Rapid rough drawings,Good for time-lapse drawing sequences.
+SFX-010,Drawing & Writing,pencil_sketch_slow.wav,slow pencil sketching on paper,Careful outlines,Use when the drawing visibly slows down.
+SFX-011,Drawing & Writing,pencil_shading.wav,graphite pencil shading paper,Shaded areas and gradients,Loop only if the texture remains seamless.
+SFX-012,Drawing & Writing,pencil_crosshatch.wav,pencil cross hatching texture,Textured illustration fills,Layer quietly under the drawing.
+SFX-013,Drawing & Writing,pencil_eraser_rub.wav,pencil eraser rubbing paper,Correcting a sketch,Match the duration of the visible erasing.
+SFX-014,Drawing & Writing,whiteboard_marker_start.wav,whiteboard marker first contact writing,Opening whiteboard stroke,A slightly squeaky dry-erase texture.
+SFX-015,Drawing & Writing,whiteboard_marker_continuous.wav,dry erase marker writing on whiteboard,Whiteboard diagrams and labels,Use longer takes for continuous writing.
+SFX-016,Drawing & Writing,whiteboard_marker_squeak.wav,whiteboard marker squeak close up,Occasional marker squeak,Use sparingly; avoid harsh or distracting squeaks.
+SFX-017,Drawing & Writing,whiteboard_circle.wav,whiteboard marker drawing circle,Whiteboard callouts,Sync to the full circle motion.
+SFX-018,Drawing & Writing,whiteboard_underline.wav,whiteboard marker underline stroke,Emphasis under a key term,End the sound exactly at the end of the line.
+SFX-019,Drawing & Writing,whiteboard_erase.wav,whiteboard eraser wiping board,Clearing a diagram,Use a broad wipe sound for broad erasing.
+SFX-020,Drawing & Writing,chalk_writing.wav,chalk writing on chalkboard,Classroom or vintage explainer look,A dry granular texture.
+SFX-021,Drawing & Writing,chalk_drawing.wav,chalk drawing line on blackboard,Sketches on blackboard,Sync each line or use a short sequence.
+SFX-022,Drawing & Writing,highlighter_swipe.wav,highlighter pen swipe across paper,Highlighting key phrases,Use a soft felt-tip swipe.
+SFX-023,Drawing & Writing,felt_tip_marker.wav,felt tip marker drawing paper,Colouring diagrams,Good for coloured illustration passes.
+SFX-024,Drawing & Writing,marker_cap_off.wav,marker cap removal click,Before writing begins,"Use a crisp, close cap pop."
+SFX-025,Drawing & Writing,marker_cap_on.wav,marker cap clicking back onto marker,End of drawing action,"A small plastic snap, not an exaggerated impact."
+SFX-026,Drawing & Writing,pen_click.wav,pen click close up,Thinking beat or writing start,"Use once, not as a repetitive tick."
+SFX-027,Drawing & Writing,ruler_line.wav,ruler sliding and pencil drawing straight line,Straight diagrams and measurement lines,Pair ruler movement with pencil line.
+SFX-028,Drawing & Writing,compass_circle.wav,drawing compass making circle on paper,Geometry and technical diagrams,Use for a precise circular drawing.
+SFX-029,Drawing & Writing,brush_ink_stroke.wav,ink brush stroke on paper,Illustrative or artistic explainer,Use only when the visual uses brush/ink.
+SFX-030,Drawing & Writing,paint_marker_fill.wav,paint marker coloring paper,Large filled shapes,"Choose a soft, controlled stroke."
+SFX-031,Drawing & Writing,finger_trace_paper.wav,finger tracing paper surface,Pointing out a diagram feature,Very subtle tactile texture.
+SFX-032,Paper & Desk Foley,paper_rustle_light.wav,light paper rustling close up,Small page movements,Keep low in the mix.
+SFX-033,Paper & Desk Foley,paper_rustle_heavy.wav,paper rustling handling sheets,Handling several pages,Use for more noticeable page movement.
+SFX-034,Paper & Desk Foley,single_page_turn.wav,single paper page turn close up,Page transition,Cut at the visual page turn.
+SFX-035,Paper & Desk Foley,notebook_page_flip.wav,notebook page flipping,Notebook scene changes,"Use a natural, unforced flip."
+SFX-036,Paper & Desk Foley,paper_slide_desk.wav,paper sliding across wooden desk,Moving a sheet into frame,Sync the slide to the movement.
+SFX-037,Paper & Desk Foley,paper_place_desk.wav,paper placed on desk,Starting a new drawing,"A soft landing, no huge thump."
+SFX-038,Paper & Desk Foley,paper_lift.wav,lifting sheet of paper from desk,Removing or revealing a sheet,Use with a visible lift.
+SFX-039,Paper & Desk Foley,paper_unfold.wav,unfolding sheet of paper,Revealing a note or diagram,A longer rustle works well.
+SFX-040,Paper & Desk Foley,paper_fold.wav,folding paper close up,Folding a page or note,Match folds to visible creases.
+SFX-041,Paper & Desk Foley,paper_crumple_light.wav,light paper crumpling,Discarding a rough sketch,Use only when the visual supports it.
+SFX-042,Paper & Desk Foley,paper_crumple_full.wav,paper crumpling into ball,Throwaway/restart moment,Keep brief and controlled.
+SFX-043,Paper & Desk Foley,sticky_note_peel.wav,peeling sticky note from pad,Adding a sticky note,A short adhesive peel.
+SFX-044,Paper & Desk Foley,sticky_note_place.wav,placing sticky note on paper,Callout or reminder,Pair with a gentle tap.
+SFX-045,Paper & Desk Foley,notebook_open.wav,opening notebook on desk,Beginning a lesson,A quiet cover and page movement.
+SFX-046,Paper & Desk Foley,notebook_close.wav,closing notebook on desk,Ending a section,Use a soft close.
+SFX-047,Paper & Desk Foley,pen_tap_paper.wav,pen tapping lightly on paper,Pause or thinking beat,One or two taps only.
+SFX-048,Paper & Desk Foley,pencil_drop_desk.wav,pencil placed on wooden desk,Setting down a pencil,Prefer a gentle placement over a loud drop.
+SFX-049,Paper & Desk Foley,marker_place_desk.wav,marker placed on desk,Putting marker down,Sync to the contact moment.
+SFX-050,Paper & Desk Foley,ruler_slide.wav,ruler sliding on paper,Measuring or aligning,Use a short dry slide.
+SFX-051,Paper & Desk Foley,scissors_paper_snip.wav,scissors cutting paper,Cutout or craft visual,Only use when scissors are visible.
+SFX-052,Paper & Desk Foley,tape_peel.wav,adhesive tape peeling from roll,Attaching a label or paper,"Use a short peel, not a long loop."
+SFX-053,Paper & Desk Foley,tape_press.wav,tape pressed onto paper,Securing a note,A soft fingertip press.
+SFX-054,Paper & Desk Foley,desk_finger_tap.wav,fingers tapping wooden desk,Quiet pause or beat,Keep understated.
+SFX-055,Paper & Desk Foley,paper_stack_align.wav,aligning stack of papers on desk,Organising pages,A light edge tap sequence.
+SFX-056,Paper & Desk Foley,clipboard_clip.wav,clipboard metal clip opening closing,Starting a worksheet,Use a clear but not harsh clip click.
+SFX-057,Animation & Transitions,soft_whoosh_short.wav,soft short airy whoosh transition,Small reveals and movement,"Use for quick, subtle motion."
+SFX-058,Animation & Transitions,whoosh_medium.wav,medium soft cinematic whoosh,Scene or camera transition,Avoid overusing whooshes.
+SFX-059,Animation & Transitions,whoosh_rise.wav,gentle rising whoosh,Build-up to a reveal,Keep below narration.
+SFX-060,Animation & Transitions,whoosh_fall.wav,soft falling whoosh,Moving into next scene,Pair with downward or settling motion.
+SFX-061,Animation & Transitions,marker_circle_accent.wav,subtle marker circle sound effect,Circle callout,Prefer real marker foley over synthetic sound.
+SFX-062,Animation & Transitions,line_draw_reveal.wav,hand drawn line reveal sound,Animated line drawing,Use a short pencil/marker layer.
+SFX-063,Animation & Transitions,soft_pop.wav,soft rounded pop sound effect,Icon or label appearance,Avoid cartoonishly loud pops.
+SFX-064,Animation & Transitions,tiny_click.wav,subtle interface click sound,Small UI or diagram detail,Very short transient.
+SFX-065,Animation & Transitions,gentle_chime.wav,gentle confirmation chime,Completed diagram or key takeaway,Use sparingly for meaningful moments.
+SFX-066,Animation & Transitions,highlight_sparkle.wav,subtle sparkle shimmer sound,Important visual emphasis,"Keep delicate, not magical overload."
+SFX-067,Animation & Transitions,page_flip_transition.wav,paper page flip transition sound,Moving to next page,Use real page-turn foley when possible.
+SFX-068,Animation & Transitions,erase_swipe.wav,soft eraser wipe sound effect,Erasing an illustration,Match wipe direction and duration.
+SFX-069,Animation & Transitions,draw_complete.wav,soft drawing completion sound,End of diagram build,A restrained confirmation accent.
+SFX-070,Animation & Transitions,zoom_whoosh.wav,subtle camera zoom whoosh,Zoom into detail,Keep short and low.
+SFX-071,Animation & Transitions,focus_ping.wav,soft focus ping sound,Calling attention to a detail,Use once per major focus shift.
+SFX-072,Animation & Transitions,low_impact_soft.wav,soft low impact thump,Major section title or reveal,Avoid excessive bass.
+SFX-073,Animation & Transitions,transition_sweep.wav,smooth airy transition sweep,Between major scenes,Choose a sound with a clean tail.
+SFX-074,Animation & Transitions,riser_short.wav,short gentle cinematic riser,Build toward an important point,Resolve cleanly into the reveal.
+SFX-075,Animation & Transitions,reverse_swell.wav,soft reverse swell transition,Pre-reveal moment,Keep subtle and short.
+SFX-076,Animation & Transitions,diagram_node_pop.wav,small soft pop for diagram node,Nodes appearing in a flowchart,Use consistently for related nodes.
+SFX-077,Animation & Transitions,arrow_swipe.wav,short directional swipe sound,Arrow or pointer animation,Pan or direction should match motion.
+SFX-078,Animation & Transitions,underline_accent.wav,short marker underline sound effect,Emphasised word,A real marker swipe is often best.
+SFX-079,Animation & Transitions,soft_tick.wav,soft wooden tick sound,Step-by-step points,Use consistent volume.
+SFX-080,Animation & Transitions,section_transition.wav,minimal cinematic section transition,Chapter change,A restrained audio signature.
+SFX-081,Educational & Subject SFX,heartbeat_soft.wav,soft realistic heartbeat sound,Anatomy or cardiovascular explanation,Use only when relevant to the subject.
+SFX-082,Educational & Subject SFX,heart_monitor_beep.wav,single medical monitor beep,Clinical monitor visual,Avoid implying a real patient's status.
+SFX-083,Educational & Subject SFX,breath_inhale.wav,gentle human inhale sound,Respiratory explanation,Keep natural and non-dramatic.
+SFX-084,Educational & Subject SFX,breath_exhale.wav,gentle human exhale sound,Breathing cycle visual,Pair with visible exhalation.
+SFX-085,Educational & Subject SFX,blood_flow_abstract.wav,subtle flowing liquid sound design,Abstract circulation visual,"Use as stylised sound, not literal anatomy."
+SFX-086,Educational & Subject SFX,water_pour.wav,water pouring into glass,Hydration or liquid explanation,Sync to visible pour.
+SFX-087,Educational & Subject SFX,water_bubble.wav,small water bubbles,Fluid or chemistry visual,"Use short, clean bubbles."
+SFX-088,Educational & Subject SFX,liquid_drop.wav,single liquid droplet plink,Droplet or molecule callout,A delicate isolated drop.
+SFX-089,Educational & Subject SFX,lab_glass_clink.wav,laboratory glassware gentle clink,Lab scene,Avoid loud breaking-glass sounds.
+SFX-090,Educational & Subject SFX,microscope_adjust.wav,microscope focus adjustment click,Microscopy visual,A small mechanical adjustment.
+SFX-091,Educational & Subject SFX,electrical_hum_soft.wav,soft electrical equipment hum,Technology or lab background,Use as low-level ambience.
+SFX-092,Educational & Subject SFX,electronic_pulse.wav,gentle electronic pulse sound,Data or signal animation,Keep rhythmic pattern simple.
+SFX-093,Educational & Subject SFX,computer_key_tap.wav,soft computer keyboard typing,Digital information scene,Avoid dense typing under narration.
+SFX-094,Educational & Subject SFX,mechanical_click.wav,small mechanical switch click,Machine or device callout,Sync to the visible switch.
+SFX-095,Educational & Subject SFX,clock_tick_soft.wav,soft clock ticking,Time or process explanation,Use briefly; can become distracting.
+SFX-096,Educational & Subject SFX,magnify_ping.wav,subtle magnification focus sound,Zoom into a detail,Pair with visual focus.
+SFX-097,Educational & Subject SFX,atom_shimmer.wav,subtle science particle shimmer,Molecule or atom visual,"Stylised accent, not a factual sound."
+SFX-098,Educational & Subject SFX,data_beep_pair.wav,two soft electronic beeps,Data point or measurement,Keep consistent across the video.
+SFX-099,Educational & Subject SFX,notification_soft.wav,subtle notification tone,Message or alert illustration,Avoid recognisable branded tones.
+SFX-100,Educational & Subject SFX,success_tone_soft.wav,short gentle success tone,Completed process,Use only for genuine completion.
+SFX-101,Educational & Subject SFX,wind_soft.wav,soft airy wind ambience,Outdoor or atmospheric scene,Keep low and unobtrusive.
+SFX-102,Educational & Subject SFX,fire_crackle_soft.wav,gentle fireplace crackle,Heat or historical scene,Use only if context supports it.
+SFX-103,Educational & Subject SFX,footsteps_light.wav,quiet footsteps on floor,Character enters or moves,Match surface and pace.
+SFX-104,Educational & Subject SFX,door_open_soft.wav,quiet door opening,Entering a new scene,Use only with matching visual.
+SFX-105,Educational & Subject SFX,fabric_rustle.wav,subtle clothing fabric movement,Human character movement,Keep very low in the mix.
+SFX-106,Human Foley & Voice Texture,natural_room_tone.wav,quiet indoor room tone,Continuity under narration,Record a clean 20-60 second bed.
+SFX-107,Human Foley & Voice Texture,gentle_breathing.wav,subtle natural breathing,Close human presence,Do not exaggerate or place too close.
+SFX-108,Human Foley & Voice Texture,finger_snap_soft.wav,soft finger snap,Emphasis or transition,Use sparingly.
+SFX-109,Human Foley & Voice Texture,finger_tap_page.wav,finger tapping paper,Pointing to a page,Sync to the fingertip contact.
+SFX-110,Human Foley & Voice Texture,chair_shift.wav,quiet chair movement,Person adjusts position,Use only if the person is on screen.
+SFX-111,Human Foley & Voice Texture,sleeve_rustle.wav,soft sleeve fabric rustle,Arm moves while drawing,Keep subtle.
+SFX-112,Human Foley & Voice Texture,hand_brush_paper.wav,hand brushing across paper,Hand moves across page,Match contact and motion.
+SFX-113,Human Foley & Voice Texture,soft_throat_clear.wav,subtle throat clearing,Natural human moment,Usually omit from polished narration.
+SFX-114,Human Foley & Voice Texture,mouth_click_subtle.wav,subtle mouth click foley,Close-mic voice texture,Use only when intentionally naturalistic.
+SFX-115,Human Foley & Voice Texture,desk_surface_touch.wav,hand touching wooden desk,Hand rests on desk,A quiet tactile accent.
+SFX-116,Music & Ambience,warm_acoustic_loop.wav,warm minimal acoustic guitar instrumental,Hand-drawn educational explainer,Choose a loop with space for narration.
+SFX-117,Music & Ambience,minimal_piano_loop.wav,minimal soft piano background instrumental,Medical or reflective education,Avoid busy melodies.
+SFX-118,Music & Ambience,ambient_science_bed.wav,subtle atmospheric electronic ambient music,Science and technology,Keep tonal movement gentle.
+SFX-119,Music & Ambience,documentary_orchestral_bed.wav,restrained documentary orchestral underscore,Historical or serious topic,Build slowly; avoid trailer-style intensity.
+SFX-120,Music & Ambience,playful_marimba_loop.wav,light playful marimba instrumental,Children's education,Keep cheerful without becoming distracting.
+SFX-121,Music & Ambience,corporate_minimal_bed.wav,minimal modern corporate ambient music,Business education,Avoid generic high-energy corporate cues.
+SFX-122,Music & Ambience,futuristic_synth_bed.wav,subtle futuristic synth ambient,Digital technology explainer,Use a restrained sound palette.
+SFX-123,Music & Ambience,soft_piano_strings.wav,gentle emotional piano and strings,Human stories and reflective endings,Leave room for dialogue.
+SFX-124,Music & Ambience,quiet_studio_ambience.wav,quiet studio room ambience,Consistent indoor scene bed,"Use a seamless, low-noise loop."
+SFX-125,Music & Ambience,soft_outdoor_ambience.wav,subtle outdoor ambience birds distant wind,Outdoor illustration scene,Avoid prominent individual bird calls.

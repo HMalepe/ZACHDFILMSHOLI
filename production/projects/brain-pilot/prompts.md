@@ -1,4 +1,4 @@
-# Generation plan (NOT RUN, awaiting approval)
+# Generation plan (RUN 2026-12-10: final batch, 480 credits; see manifest.json for what changed)
 
 **Continuity method:** each clip starts from the **last frame of the previous clip**, so the drawing builds up on one board
 with the same hand, marker and camera. The last frame is extracted locally and uploaded to OpenArt as the next start

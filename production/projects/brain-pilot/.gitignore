@@ -1,0 +1,11 @@
+# keep the paid clips, scripts and share copy; skip rebuildable or heavy intermediates
+final/*_master.mp4
+work/
+edit/pieces/
+edit/net/
+edit/labels/
+edit/qa/
+edit/fonts/
+edit/audio/*.wav
+!edit/audio/vo.wav
+edit/brain-explainer_master.mp4

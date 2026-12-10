@@ -1,0 +1,183 @@
+1
+00:00:01,000 --> 00:00:02,759
+This is your brain.
+
+2
+00:00:02,759 --> 00:00:04,759
+About 1.4 kilograms,
+
+3
+00:00:04,759 --> 00:00:06,599
+and it runs everything you do.
+
+4
+00:00:06,599 --> 00:00:08,440
+It has three main parts.
+
+5
+00:00:08,440 --> 00:00:10,439
+The biggest is the cerebrum.
+
+6
+00:00:10,439 --> 00:00:11,960
+Its wrinkled outer layer,
+
+7
+00:00:11,960 --> 00:00:13,000
+the cortex,
+
+8
+00:00:13,000 --> 00:00:14,279
+is where much of your thinking
+
+9
+00:00:14,279 --> 00:00:15,000
+happens.
+
+10
+00:00:15,000 --> 00:00:17,000
+Each half has four lobes.
+
+11
+00:00:17,000 --> 00:00:17,800
+Frontal,
+
+12
+00:00:17,800 --> 00:00:19,800
+involved in planning and movement.
+
+13
+00:00:19,800 --> 00:00:20,839
+Parietal,
+
+14
+00:00:20,839 --> 00:00:22,760
+in touch and body position.
+
+15
+00:00:22,760 --> 00:00:23,559
+Temporal,
+
+16
+00:00:23,559 --> 00:00:25,160
+in hearing and memory.
+
+17
+00:00:25,160 --> 00:00:26,199
+Occipital,
+
+18
+00:00:26,199 --> 00:00:27,239
+in vision.
+
+19
+00:00:27,239 --> 00:00:28,679
+Tucked underneath at the back is
+
+20
+00:00:28,679 --> 00:00:29,800
+the cerebellum,
+
+21
+00:00:29,800 --> 00:00:32,359
+which fine-tunes balance and coordination.
+
+22
+00:00:32,359 --> 00:00:34,039
+And the brainstem connects it all
+
+23
+00:00:34,039 --> 00:00:35,479
+to the spinal cord.
+
+24
+00:00:35,479 --> 00:00:37,000
+It keeps you breathing and your
+
+25
+00:00:37,000 --> 00:00:37,960
+heart beating,
+
+26
+00:00:37,960 --> 00:00:39,560
+without you thinking about it.
+
+27
+00:00:39,560 --> 00:00:41,159
+All of this runs on cells
+
+28
+00:00:41,159 --> 00:00:42,359
+called neurons.
+
+29
+00:00:42,359 --> 00:00:44,439
+About 86 billion of them.
+
+30
+00:00:44,439 --> 00:00:46,359
+A neuron sends an electrical signal
+
+31
+00:00:46,359 --> 00:00:47,799
+down a long fibre called an
+
+32
+00:00:47,799 --> 00:00:48,679
+axon.
+
+33
+00:00:48,679 --> 00:00:49,640
+At the end,
+
+34
+00:00:49,640 --> 00:00:51,640
+it releases chemical messengers across a
+
+35
+00:00:51,640 --> 00:00:52,439
+tiny gap,
+
+36
+00:00:52,439 --> 00:00:53,320
+the synapse,
+
+37
+00:00:53,320 --> 00:00:54,520
+to the next cell.
+
+38
+00:00:54,520 --> 00:00:56,280
+One signal is simple.
+
+39
+00:00:56,280 --> 00:00:57,159
+Billions,
+
+40
+00:00:57,159 --> 00:00:58,840
+firing together in networks,
+
+41
+00:00:58,840 --> 00:00:59,799
+become a thought,
+
+42
+00:00:59,799 --> 00:01:00,679
+a memory,
+
+43
+00:01:00,679 --> 00:01:01,719
+a movement.
+
+44
+00:01:01,719 --> 00:01:03,880
+This map is a simplification.
+
+45
+00:01:03,880 --> 00:01:05,480
+Most of what you do uses
+
+46
+00:01:05,480 --> 00:01:07,983
+many regions working together.

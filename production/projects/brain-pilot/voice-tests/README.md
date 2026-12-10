@@ -16,7 +16,7 @@ Same 36 words read by each voice. `00-all-voices.mp4` plays them back to back wi
 | 10 | 10-kokoro-heart.mp3 | af_heart | Kokoro (offline) | 175 | yes (Apache-2.0) |
 | 11 | 11-kokoro-george.mp3 | bm_george | Kokoro (offline) | 151 | yes (Apache-2.0) |
 
-Default pick: 1 (Andrew). Backup: 2 (Ava). These are tests, not approved assets; they are not on the public site.
+Chosen: William (8), full read `full-william-au.mp3`. Backup: Ryan (5) at +8%. These are tests, not approved assets; they are not on the public site.
 
 ## Shortlist (user's picks): full script reads
 | File | Voice | Rate | Length |

@@ -1,4 +1,4 @@
-# Script v01: How the Human Brain Works (16:9 master, about 70 s, natural US English voice: en-US-AndrewMultilingualNeural, free via edge-tts; backup en-US-AvaMultilingualNeural)
+# Script v01: How the Human Brain Works (16:9 master, about 70 s, Australian English voice: en-AU-WilliamMultilingualNeural at +0%, free via edge-tts (chosen by Holiday); backup en-GB-RyanNeural +8%)
 
 | # | Narration | On screen (drawn by hand) | Labels added in post |
 |---|---|---|---|
